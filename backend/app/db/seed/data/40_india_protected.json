@@ -1,0 +1,225 @@
+{
+  "note": "Indian protected areas. Outlines are LOW-VERTEX SCHEMATIC polygons approximating real position and extent; notification years, areas and flagship species are real. Kanha National Park and Kanha Tiger Reserve are both included on purpose - they normalise to the same short name and give the ambiguity/clarification path a genuine case.",
+
+  "entities": [
+    { "slug": "jim-corbett-national-park", "canonical_name": "Jim Corbett National Park", "entity_type": "national_park", "summary": "India's oldest national park, in the Himalayan foothills of Uttarakhand, and the birthplace of Project Tiger.", "country_code": "IN", "state_code": "IN-UT", "prominence": 86,
+      "aliases": ["Corbett National Park", "Jim Corbett", "Corbett", "Hailey National Park"], "sources": ["moefcc-protected-areas", "ntca"],
+      "admin_regions": { "located_in": ["IN-UT"] },
+      "facts": [
+        { "key": "established", "label": "Established", "numeric": 1936, "unit": "", "source": "moefcc-protected-areas" },
+        { "key": "area_sq_km", "label": "Core area", "numeric": 520, "unit": "km²", "source": "moefcc-protected-areas" },
+        { "key": "flagship_species", "label": "Flagship species", "text": "Bengal tiger, Asian elephant", "source": "ntca" },
+        { "key": "significance", "label": "Significance", "text": "India's oldest national park; Project Tiger was launched here in 1973", "source": "ntca" }
+      ],
+      "geometry": { "polygon": [[[78.75,29.45],[78.78,29.62],[79.00,29.70],[79.18,29.60],[79.12,29.42],[78.90,29.38],[78.75,29.45]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "kanha-national-park", "canonical_name": "Kanha National Park", "entity_type": "national_park", "summary": "A large sal and bamboo forest park on the Maikal range of Madhya Pradesh, the setting that inspired Kipling's Jungle Book.", "country_code": "IN", "state_code": "IN-MP", "prominence": 84,
+      "aliases": ["Kanha", "Kanha NP"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-MP"] },
+      "facts": [
+        { "key": "established", "label": "Established", "numeric": 1955, "unit": "", "source": "moefcc-protected-areas" },
+        { "key": "area_sq_km", "label": "Area", "numeric": 940, "unit": "km²", "source": "moefcc-protected-areas" },
+        { "key": "flagship_species", "label": "Flagship species", "text": "Bengal tiger and the hard-ground barasingha (swamp deer)", "source": "moefcc-protected-areas" }
+      ],
+      "geometry": { "polygon": [[[80.55,22.15],[80.55,22.42],[80.85,22.52],[81.10,22.40],[81.05,22.12],[80.75,22.08],[80.55,22.15]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "kanha-tiger-reserve", "canonical_name": "Kanha Tiger Reserve", "entity_type": "tiger_reserve", "summary": "A Project Tiger reserve in Madhya Pradesh whose core comprises Kanha National Park, together with a surrounding buffer zone.", "country_code": "IN", "state_code": "IN-MP", "prominence": 76,
+      "aliases": ["Kanha", "Kanha TR"], "sources": ["ntca"],
+      "admin_regions": { "located_in": ["IN-MP"] },
+      "facts": [
+        { "key": "established", "label": "Declared a tiger reserve", "numeric": 1973, "unit": "", "source": "ntca" },
+        { "key": "area_sq_km", "label": "Total area", "numeric": 2051, "unit": "km²", "source": "ntca" },
+        { "key": "structure", "label": "Structure", "text": "Kanha National Park forms the core; a buffer zone surrounds it", "source": "ntca" }
+      ],
+      "geometry": { "polygon": [[[80.40,22.00],[80.40,22.55],[80.85,22.68],[81.25,22.52],[81.20,21.98],[80.78,21.90],[80.40,22.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "bandhavgarh-national-park", "canonical_name": "Bandhavgarh National Park", "entity_type": "national_park", "summary": "A Madhya Pradesh park around the historic Bandhavgarh fort, noted for one of the highest tiger densities in India.", "country_code": "IN", "state_code": "IN-MP", "prominence": 80,
+      "aliases": ["Bandhavgarh", "Bandhavgarh NP"], "sources": ["moefcc-protected-areas", "ntca"],
+      "admin_regions": { "located_in": ["IN-MP"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1968, "unit": "", "source": "moefcc-protected-areas" }, { "key": "flagship_species", "label": "Flagship species", "text": "Bengal tiger", "source": "ntca" }, { "key": "notable", "label": "Notable for", "text": "Among the highest tiger densities in India; the Bandhavgarh fort sits within the park", "source": "ntca" } ],
+      "geometry": { "polygon": [[[80.90,23.55],[80.92,23.80],[81.15,23.90],[81.32,23.78],[81.25,23.52],[81.05,23.48],[80.90,23.55]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "pench-national-park", "canonical_name": "Pench National Park", "entity_type": "national_park", "summary": "A teak forest park straddling the Madhya Pradesh-Maharashtra border along the Pench river.", "country_code": "IN", "state_code": "IN-MP", "prominence": 66,
+      "aliases": ["Pench", "Pench NP"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-MP", "IN-MH"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1975, "unit": "", "source": "moefcc-protected-areas" }, { "key": "river", "label": "River", "text": "Pench, a tributary of the Kanhan", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[79.10,21.60],[79.12,21.82],[79.32,21.92],[79.50,21.82],[79.45,21.60],[79.28,21.55],[79.10,21.60]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "satpura-national-park", "canonical_name": "Satpura National Park", "entity_type": "national_park", "summary": "A rugged park in the Satpura range of Madhya Pradesh, part of the Pachmarhi Biosphere Reserve.", "country_code": "IN", "state_code": "IN-MP", "prominence": 62,
+      "aliases": ["Satpura National Park", "Satpura NP"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-MP"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1981, "unit": "", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[78.10,22.32],[78.12,22.58],[78.35,22.70],[78.58,22.58],[78.52,22.32],[78.32,22.26],[78.10,22.32]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "kaziranga-national-park", "canonical_name": "Kaziranga National Park", "entity_type": "national_park", "summary": "A UNESCO World Heritage site on the Brahmaputra floodplain of Assam, holding roughly two-thirds of the world's one-horned rhinoceroses.", "country_code": "IN", "state_code": "IN-AS", "prominence": 90,
+      "aliases": ["Kaziranga", "Kaziranga NP"], "sources": ["moefcc-protected-areas", "unesco-mab"],
+      "admin_regions": { "located_in": ["IN-AS"] },
+      "facts": [
+        { "key": "established", "label": "Established", "numeric": 1974, "unit": "", "source": "moefcc-protected-areas" },
+        { "key": "area_sq_km", "label": "Area", "numeric": 430, "unit": "km²", "source": "moefcc-protected-areas" },
+        { "key": "flagship_species", "label": "Flagship species", "text": "Indian one-horned rhinoceros", "source": "moefcc-protected-areas" },
+        { "key": "world_heritage", "label": "UNESCO World Heritage", "text": "Inscribed in 1985", "source": "unesco-mab" },
+        { "key": "big_five", "label": "Notable for", "text": "The 'Big Five' - rhino, tiger, elephant, wild water buffalo and swamp deer", "source": "moefcc-protected-areas" }
+      ],
+      "geometry": { "polygon": [[[92.85,26.55],[92.88,26.72],[93.25,26.78],[93.60,26.70],[93.55,26.55],[93.15,26.50],[92.85,26.55]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "manas-national-park", "canonical_name": "Manas National Park", "entity_type": "national_park", "summary": "A UNESCO World Heritage site on the Assam-Bhutan border, home to the pygmy hog and golden langur.", "country_code": "IN", "state_code": "IN-AS", "prominence": 70,
+      "aliases": ["Manas", "Manas NP"], "sources": ["moefcc-protected-areas", "unesco-mab"],
+      "admin_regions": { "located_in": ["IN-AS"] },
+      "facts": [ { "key": "world_heritage", "label": "UNESCO World Heritage", "text": "Inscribed in 1985", "source": "unesco-mab" }, { "key": "flagship_species", "label": "Flagship species", "text": "Pygmy hog, golden langur, Bengal tiger", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[90.78,26.62],[90.80,26.82],[91.00,26.90],[91.22,26.80],[91.18,26.60],[90.98,26.56],[90.78,26.62]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "namdapha-national-park", "canonical_name": "Namdapha National Park", "entity_type": "national_park", "summary": "A vast park in Arunachal Pradesh spanning tropical forest to alpine zones, the only protected area where four big cat species occur.", "country_code": "IN", "state_code": "IN-AR", "prominence": 60,
+      "aliases": ["Namdapha", "Namdapha NP"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-AR"] },
+      "facts": [ { "key": "notable", "label": "Notable for", "text": "The only park in the world with four big cats - tiger, leopard, snow leopard and clouded leopard", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[96.10,27.22],[96.15,27.50],[96.42,27.62],[96.70,27.48],[96.62,27.20],[96.35,27.14],[96.10,27.22]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "gir-national-park", "canonical_name": "Gir National Park", "entity_type": "national_park", "summary": "The last wild refuge of the Asiatic lion, in the Saurashtra region of Gujarat.", "country_code": "IN", "state_code": "IN-GJ", "prominence": 88,
+      "aliases": ["Gir", "Gir Forest", "Sasan Gir", "Gir National Park and Wildlife Sanctuary"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-GJ"] },
+      "facts": [
+        { "key": "established", "label": "Established", "numeric": 1975, "unit": "", "source": "moefcc-protected-areas" },
+        { "key": "flagship_species", "label": "Flagship species", "text": "Asiatic lion", "source": "moefcc-protected-areas" },
+        { "key": "significance", "label": "Significance", "text": "The only place in the wild where the Asiatic lion survives", "source": "moefcc-protected-areas" }
+      ],
+      "geometry": { "polygon": [[[70.55,21.05],[70.58,21.22],[70.90,21.32],[71.20,21.22],[71.15,21.02],[70.85,20.98],[70.55,21.05]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "ranthambore-national-park", "canonical_name": "Ranthambore National Park", "entity_type": "national_park", "summary": "A dry deciduous park in eastern Rajasthan at the junction of the Aravalli and Vindhya ranges, around the Ranthambore fort.", "country_code": "IN", "state_code": "IN-RJ", "prominence": 84,
+      "aliases": ["Ranthambore", "Ranthambhore", "Ranthambore NP", "Ranthambhore National Park"], "sources": ["moefcc-protected-areas", "ntca"],
+      "admin_regions": { "located_in": ["IN-RJ"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1980, "unit": "", "source": "moefcc-protected-areas" }, { "key": "flagship_species", "label": "Flagship species", "text": "Bengal tiger", "source": "ntca" }, { "key": "location_note", "label": "Location", "text": "At the meeting point of the Aravalli and Vindhya ranges", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[76.22,25.92],[76.25,26.10],[76.45,26.20],[76.62,26.10],[76.58,25.90],[76.38,25.86],[76.22,25.92]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "sariska-tiger-reserve", "canonical_name": "Sariska Tiger Reserve", "entity_type": "tiger_reserve", "summary": "A Rajasthan reserve in the Aravalli hills, the first in the world to successfully relocate tigers after local extinction.", "country_code": "IN", "state_code": "IN-RJ", "prominence": 66,
+      "aliases": ["Sariska", "Sariska National Park"], "sources": ["ntca"],
+      "admin_regions": { "located_in": ["IN-RJ"] },
+      "facts": [ { "key": "notable", "label": "Notable for", "text": "First reserve in the world to successfully reintroduce tigers after they were wiped out locally", "source": "ntca" } ],
+      "geometry": { "polygon": [[[76.20,27.12],[76.22,27.38],[76.42,27.50],[76.60,27.38],[76.55,27.12],[76.38,27.06],[76.20,27.12]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "desert-national-park", "canonical_name": "Desert National Park", "entity_type": "national_park", "summary": "A large park in the Thar Desert near Jaisalmer, one of the last strongholds of the Great Indian Bustard.", "country_code": "IN", "state_code": "IN-RJ", "prominence": 68,
+      "aliases": ["Desert NP", "Thar Desert National Park"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-RJ"] },
+      "facts": [
+        { "key": "established", "label": "Established", "numeric": 1980, "unit": "", "source": "moefcc-protected-areas" },
+        { "key": "area_sq_km", "label": "Area", "numeric": 3162, "unit": "km²", "source": "moefcc-protected-areas" },
+        { "key": "flagship_species", "label": "Flagship species", "text": "Great Indian Bustard", "source": "moefcc-protected-areas" },
+        { "key": "districts", "label": "Districts", "text": "Jaisalmer and Barmer", "source": "moefcc-protected-areas" }
+      ],
+      "geometry": { "polygon": [[[70.52,26.55],[70.55,26.95],[70.90,27.10],[71.28,26.95],[71.22,26.55],[70.85,26.45],[70.52,26.55]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "keoladeo-national-park", "canonical_name": "Keoladeo National Park", "entity_type": "national_park", "summary": "A man-made wetland at Bharatpur, Rajasthan - a UNESCO World Heritage site and Ramsar site famed for migratory waterbirds.", "country_code": "IN", "state_code": "IN-RJ", "prominence": 74,
+      "aliases": ["Keoladeo Ghana National Park", "Bharatpur Bird Sanctuary", "Keoladeo", "Bharatpur"], "sources": ["ramsar-sis", "unesco-mab", "moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-RJ"] },
+      "facts": [ { "key": "ramsar_year", "label": "Designated Ramsar site", "numeric": 1981, "unit": "", "source": "ramsar-sis" }, { "key": "world_heritage", "label": "UNESCO World Heritage", "text": "Inscribed in 1985", "source": "unesco-mab" }, { "key": "notable", "label": "Notable for", "text": "Wintering ground for large numbers of migratory waterfowl", "source": "ramsar-sis" } ],
+      "geometry": { "polygon": [[[77.49,27.13],[77.49,27.18],[77.53,27.20],[77.56,27.17],[77.55,27.13],[77.52,27.12],[77.49,27.13]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "sundarbans-national-park", "canonical_name": "Sundarbans National Park", "entity_type": "national_park", "summary": "The Indian portion of the world's largest mangrove forest, in the Ganga-Brahmaputra delta of West Bengal.", "country_code": "IN", "state_code": "IN-WB", "prominence": 90,
+      "aliases": ["Sundarbans", "Sunderbans", "Sundarban National Park", "Sunderban"], "sources": ["moefcc-protected-areas", "unesco-mab", "ramsar-sis"],
+      "admin_regions": { "located_in": ["IN-WB"] },
+      "facts": [
+        { "key": "world_heritage", "label": "UNESCO World Heritage", "text": "Inscribed in 1987", "source": "unesco-mab" },
+        { "key": "flagship_species", "label": "Flagship species", "text": "Royal Bengal tiger, estuarine crocodile", "source": "moefcc-protected-areas" },
+        { "key": "ecosystem", "label": "Ecosystem", "text": "The largest mangrove forest in the world, shared with Bangladesh", "source": "unesco-mab" }
+      ],
+      "geometry": { "polygon": [[[88.60,21.55],[88.62,21.90],[88.85,22.00],[89.10,21.88],[89.05,21.52],[88.82,21.48],[88.60,21.55]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "simlipal-national-park", "canonical_name": "Simlipal National Park", "entity_type": "national_park", "summary": "A large sal forest park on the Mayurbhanj plateau of Odisha, part of the Similipal Biosphere Reserve.", "country_code": "IN", "state_code": "IN-OR", "prominence": 60,
+      "aliases": ["Similipal", "Simlipal", "Similipal National Park"], "sources": ["moefcc-protected-areas", "unesco-mab"],
+      "admin_regions": { "located_in": ["IN-OR"] },
+      "facts": [ { "key": "notable", "label": "Notable for", "text": "Melanistic (black) tigers and the Joranda and Barehipani waterfalls", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[86.02,21.55],[86.05,21.95],[86.32,22.10],[86.60,21.92],[86.54,21.52],[86.28,21.46],[86.02,21.55]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "periyar-national-park", "canonical_name": "Periyar National Park", "entity_type": "national_park", "summary": "A park around the Periyar reservoir in the Cardamom Hills of Kerala, known for elephant herds viewed from boats.", "country_code": "IN", "state_code": "IN-KL", "prominence": 74,
+      "aliases": ["Periyar", "Periyar Wildlife Sanctuary", "Thekkady"], "sources": ["moefcc-protected-areas", "ntca"],
+      "admin_regions": { "located_in": ["IN-KL"] },
+      "facts": [ { "key": "flagship_species", "label": "Flagship species", "text": "Asian elephant, Bengal tiger", "source": "ntca" }, { "key": "setting", "label": "Setting", "text": "Around the Periyar artificial lake in the Cardamom Hills", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[77.02,9.32],[77.04,9.52],[77.18,9.62],[77.32,9.52],[77.28,9.30],[77.14,9.26],[77.02,9.32]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "silent-valley-national-park", "canonical_name": "Silent Valley National Park", "entity_type": "national_park", "summary": "An undisturbed tropical rainforest in the Nilgiri hills of Kerala, saved from a hydroelectric project by a landmark conservation campaign.", "country_code": "IN", "state_code": "IN-KL", "prominence": 64,
+      "aliases": ["Silent Valley", "Sairandhrivanam"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-KL"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1984, "unit": "", "source": "moefcc-protected-areas" }, { "key": "significance", "label": "Significance", "text": "One of the last undisturbed tracts of South Indian tropical moist evergreen forest; the Silent Valley movement stopped a dam here", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[76.37,11.03],[76.37,11.17],[76.48,11.20],[76.56,11.12],[76.52,11.01],[76.44,10.99],[76.37,11.03]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "bandipur-national-park", "canonical_name": "Bandipur National Park", "entity_type": "national_park", "summary": "A Karnataka park at the foot of the Nilgiris, once a Mysore maharaja's hunting reserve and now a key tiger habitat.", "country_code": "IN", "state_code": "IN-KA", "prominence": 70,
+      "aliases": ["Bandipur", "Bandipur Tiger Reserve"], "sources": ["moefcc-protected-areas", "ntca"],
+      "admin_regions": { "located_in": ["IN-KA"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1974, "unit": "", "source": "ntca" }, { "key": "flagship_species", "label": "Flagship species", "text": "Bengal tiger, Asian elephant", "source": "ntca" } ],
+      "geometry": { "polygon": [[[76.40,11.60],[76.42,11.82],[76.60,11.92],[76.80,11.82],[76.75,11.60],[76.58,11.55],[76.40,11.60]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "nagarhole-national-park", "canonical_name": "Nagarhole National Park", "entity_type": "national_park", "summary": "A Karnataka park north-west of Bandipur, bounded by the Kabini reservoir, part of the Nilgiri Biosphere Reserve.", "country_code": "IN", "state_code": "IN-KA", "prominence": 64,
+      "aliases": ["Nagarhole", "Rajiv Gandhi National Park", "Nagarahole"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-KA"] },
+      "geometry": { "polygon": [[[76.00,11.92],[76.02,12.12],[76.16,12.22],[76.32,12.12],[76.28,11.90],[76.14,11.86],[76.00,11.92]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "hemis-national-park", "canonical_name": "Hemis National Park", "entity_type": "national_park", "summary": "India's largest national park, a high-altitude cold desert in Ladakh and the best-known snow leopard habitat in the country.", "country_code": "IN", "state_code": "IN-LA", "prominence": 72,
+      "aliases": ["Hemis", "Hemis High Altitude National Park"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-LA"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Largest national park in India", "source": "moefcc-protected-areas" }, { "key": "flagship_species", "label": "Flagship species", "text": "Snow leopard, Asiatic ibex, bharal", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[77.20,33.62],[77.22,33.95],[77.50,34.10],[77.80,33.96],[77.74,33.62],[77.48,33.54],[77.20,33.62]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "great-himalayan-national-park", "canonical_name": "Great Himalayan National Park", "entity_type": "national_park", "summary": "A UNESCO World Heritage site in the Kullu region of Himachal Pradesh, protecting high alpine and glacial catchments.", "country_code": "IN", "state_code": "IN-HP", "prominence": 62,
+      "aliases": ["Great Himalayan NP", "GHNP"], "sources": ["moefcc-protected-areas", "unesco-mab"],
+      "admin_regions": { "located_in": ["IN-HP"] },
+      "facts": [ { "key": "world_heritage", "label": "UNESCO World Heritage", "text": "Inscribed in 2014", "source": "unesco-mab" } ],
+      "geometry": { "polygon": [[[77.30,31.52],[77.32,31.78],[77.52,31.90],[77.78,31.78],[77.72,31.52],[77.52,31.46],[77.30,31.52]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "valley-of-flowers-national-park", "canonical_name": "Valley of Flowers National Park", "entity_type": "national_park", "summary": "A high Himalayan valley in Uttarakhand renowned for its endemic alpine flowers, a UNESCO World Heritage site.", "country_code": "IN", "state_code": "IN-UT", "prominence": 68,
+      "aliases": ["Valley of Flowers", "Phoolon ki Ghati"], "sources": ["moefcc-protected-areas", "unesco-mab"],
+      "admin_regions": { "located_in": ["IN-UT"] },
+      "facts": [ { "key": "world_heritage", "label": "UNESCO World Heritage", "text": "Inscribed in 2005, with Nanda Devi National Park", "source": "unesco-mab" } ],
+      "geometry": { "polygon": [[[79.55,30.70],[79.56,30.76],[79.62,30.79],[79.68,30.76],[79.66,30.70],[79.61,30.69],[79.55,30.70]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "dachigam-wildlife-sanctuary", "canonical_name": "Dachigam Wildlife Sanctuary", "entity_type": "wildlife_sanctuary", "summary": "A sanctuary above Srinagar protecting the last viable population of the hangul, the Kashmir stag.", "country_code": "IN", "state_code": "IN-JK", "prominence": 54,
+      "aliases": ["Dachigam", "Dachigam National Park"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-JK"] },
+      "facts": [ { "key": "flagship_species", "label": "Flagship species", "text": "Hangul (Kashmir stag)", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[74.90,34.09],[74.91,34.20],[75.00,34.25],[75.10,34.19],[75.07,34.09],[74.98,34.06],[74.90,34.09]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "mudumalai-wildlife-sanctuary", "canonical_name": "Mudumalai Wildlife Sanctuary", "entity_type": "wildlife_sanctuary", "summary": "A Tamil Nadu sanctuary at the tri-junction of Tamil Nadu, Karnataka and Kerala, contiguous with Bandipur and Wayanad.", "country_code": "IN", "state_code": "IN-TN", "prominence": 56,
+      "aliases": ["Mudumalai", "Mudumalai Tiger Reserve", "Mudumalai National Park"], "sources": ["moefcc-protected-areas", "ntca"],
+      "admin_regions": { "located_in": ["IN-TN"] },
+      "geometry": { "polygon": [[[76.40,11.50],[76.42,11.66],[76.58,11.74],[76.75,11.66],[76.70,11.49],[76.55,11.45],[76.40,11.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "bhitarkanika-wildlife-sanctuary", "canonical_name": "Bhitarkanika Wildlife Sanctuary", "entity_type": "wildlife_sanctuary", "summary": "A mangrove sanctuary in the Brahmani-Baitarani delta of Odisha, with India's largest saltwater crocodile population.", "country_code": "IN", "state_code": "IN-OR", "prominence": 52,
+      "aliases": ["Bhitarkanika", "Bhitarkanika National Park"], "sources": ["moefcc-protected-areas", "ramsar-sis"],
+      "admin_regions": { "located_in": ["IN-OR"] },
+      "facts": [ { "key": "ramsar_year", "label": "Designated Ramsar site", "numeric": 2002, "unit": "", "source": "ramsar-sis" }, { "key": "flagship_species", "label": "Flagship species", "text": "Saltwater crocodile; nearby Gahirmatha is a mass nesting site for olive ridley turtles", "source": "moefcc-protected-areas" } ],
+      "geometry": { "polygon": [[[86.72,20.52],[86.74,20.72],[86.92,20.80],[87.10,20.70],[87.04,20.50],[86.88,20.46],[86.72,20.52]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "nilgiri-biosphere-reserve", "canonical_name": "Nilgiri Biosphere Reserve", "entity_type": "biosphere_reserve", "summary": "India's first biosphere reserve, spanning the Nilgiri massif across Tamil Nadu, Kerala and Karnataka.", "country_code": "IN", "prominence": 70,
+      "aliases": ["Nilgiri Biosphere", "NBR"], "sources": ["unesco-mab"],
+      "admin_regions": { "located_in": ["IN-TN", "IN-KL", "IN-KA"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1986, "unit": "", "source": "unesco-mab" }, { "key": "significance", "label": "Significance", "text": "India's first biosphere reserve; part of the UNESCO World Network since 2000", "source": "unesco-mab" } ],
+      "geometry": { "polygon": [[[76.00,10.80],[76.02,11.70],[76.50,12.05],[77.10,11.90],[77.28,11.20],[76.90,10.75],[76.40,10.70],[76.00,10.80]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "nanda-devi-biosphere-reserve", "canonical_name": "Nanda Devi Biosphere Reserve", "entity_type": "biosphere_reserve", "summary": "A high-altitude reserve in Uttarakhand around the Nanda Devi massif and the Valley of Flowers.", "country_code": "IN", "state_code": "IN-UT", "prominence": 60,
+      "aliases": ["Nanda Devi Biosphere"], "sources": ["unesco-mab"],
+      "admin_regions": { "located_in": ["IN-UT"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1988, "unit": "", "source": "unesco-mab" } ],
+      "geometry": { "polygon": [[[79.40,30.20],[79.42,30.70],[79.80,30.92],[80.20,30.72],[80.12,30.22],[79.78,30.12],[79.40,30.20]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "gulf-of-mannar-biosphere-reserve", "canonical_name": "Gulf of Mannar Biosphere Reserve", "entity_type": "biosphere_reserve", "summary": "India's first marine biosphere reserve, protecting coral reefs, seagrass beds and dugongs off the Tamil Nadu coast.", "country_code": "IN", "state_code": "IN-TN", "prominence": 58,
+      "aliases": ["Gulf of Mannar Biosphere", "Gulf of Mannar Marine Biosphere Reserve"], "sources": ["unesco-mab"],
+      "admin_regions": { "located_in": ["IN-TN"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1989, "unit": "", "source": "unesco-mab" }, { "key": "significance", "label": "Significance", "text": "India's first marine biosphere reserve; a key dugong habitat", "source": "unesco-mab" } ],
+      "geometry": { "polygon": [[[78.10,8.80],[78.15,9.10],[78.80,9.30],[79.30,9.22],[79.25,8.92],[78.70,8.75],[78.10,8.80]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "great-nicobar-biosphere-reserve", "canonical_name": "Great Nicobar Biosphere Reserve", "entity_type": "biosphere_reserve", "summary": "A reserve covering most of Great Nicobar Island, India's southernmost territory, with endemic species and the Shompen people.", "country_code": "IN", "state_code": "IN-AN", "prominence": 50,
+      "aliases": ["Great Nicobar Biosphere"], "sources": ["unesco-mab"],
+      "admin_regions": { "located_in": ["IN-AN"] },
+      "facts": [ { "key": "established", "label": "Established", "numeric": 1989, "unit": "", "source": "unesco-mab" } ],
+      "geometry": { "polygon": [[[93.62,6.75],[93.64,7.10],[93.82,7.28],[94.00,7.10],[93.96,6.78],[93.80,6.70],[93.62,6.75]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "pachmarhi-biosphere-reserve", "canonical_name": "Pachmarhi Biosphere Reserve", "entity_type": "biosphere_reserve", "summary": "A Satpura-range reserve in Madhya Pradesh combining Satpura National Park, Bori and Pachmarhi sanctuaries.", "country_code": "IN", "state_code": "IN-MP", "prominence": 48,
+      "aliases": ["Pachmarhi Biosphere"], "sources": ["unesco-mab"],
+      "admin_regions": { "located_in": ["IN-MP"] },
+      "geometry": { "polygon": [[[78.00,22.20],[78.02,22.70],[78.40,22.86],[78.80,22.68],[78.72,22.22],[78.38,22.12],[78.00,22.20]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "agasthyamalai-biosphere-reserve", "canonical_name": "Agasthyamalai Biosphere Reserve", "entity_type": "biosphere_reserve", "summary": "A southern Western Ghats reserve straddling Kerala and Tamil Nadu around the Agastya Mala peak.", "country_code": "IN", "prominence": 44,
+      "aliases": ["Agasthyamalai", "Agastyamalai Biosphere Reserve"], "sources": ["unesco-mab"],
+      "admin_regions": { "located_in": ["IN-KL", "IN-TN"] },
+      "geometry": { "polygon": [[[77.00,8.45],[77.02,8.85],[77.25,9.00],[77.50,8.85],[77.44,8.48],[77.22,8.38],[77.00,8.45]]], "source": "schematic-dev-geometry" } }
+  ]
+}

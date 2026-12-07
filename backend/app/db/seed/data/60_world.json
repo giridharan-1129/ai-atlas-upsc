@@ -1,0 +1,392 @@
+{
+  "note": "World subset, deliberately curated rather than exhaustive (spec 1.2: do not claim coverage the dataset does not have). Peak and waterfall coordinates are real. River courses and range outlines are LOW-VERTEX SCHEMATIC. Oceans, seas and straits are a representative point plus a real bounding box. The Pacific Ocean bbox has min_lng > max_lng, which is how a feature crossing the antimeridian is encoded.",
+
+  "entities": [
+    { "slug": "asia", "canonical_name": "Asia", "entity_type": "continent", "summary": "The largest and most populous continent, extending from the Ural Mountains and the Suez to the Pacific.", "prominence": 88,
+      "sources": ["natural-earth"],
+      "geometry": { "point": [90.00, 45.00], "bbox": [25.00, -11.00, 180.00, 78.00], "approximate": true, "source": "natural-earth" },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Largest continent by area and population", "source": "natural-earth" } ] },
+
+    { "slug": "africa", "canonical_name": "Africa", "entity_type": "continent", "summary": "The second-largest continent, straddling the equator and crossed by the Sahara, the Great Rift Valley and the Congo basin.", "prominence": 84,
+      "sources": ["natural-earth"],
+      "geometry": { "point": [20.00, 0.00], "bbox": [-18.00, -35.00, 52.00, 37.50], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "europe", "canonical_name": "Europe", "entity_type": "continent", "summary": "A continent forming the western peninsulas of Eurasia, bounded in the east by the Urals and the Caucasus.", "prominence": 80,
+      "sources": ["natural-earth"],
+      "geometry": { "point": [15.00, 54.00], "bbox": [-25.00, 34.00, 60.00, 71.50], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "north-america", "canonical_name": "North America", "entity_type": "continent", "summary": "The third-largest continent, extending from the Arctic to the Isthmus of Panama.", "prominence": 80,
+      "aliases": ["N America"], "sources": ["natural-earth"],
+      "geometry": { "point": [-100.00, 45.00], "bbox": [-170.00, 7.00, -50.00, 83.00], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "south-america", "canonical_name": "South America", "entity_type": "continent", "summary": "A continent dominated by the Andes in the west and the Amazon basin in the centre and east.", "prominence": 78,
+      "aliases": ["S America"], "sources": ["natural-earth"],
+      "geometry": { "point": [-60.00, -15.00], "bbox": [-82.00, -56.00, -34.00, 13.00], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "oceania", "canonical_name": "Oceania", "entity_type": "continent", "summary": "A region of the Pacific comprising Australia, Melanesia, Micronesia and Polynesia.", "prominence": 70,
+      "aliases": ["Australia and Oceania"], "sources": ["natural-earth"],
+      "geometry": { "point": [140.00, -25.00], "bbox": [110.00, -48.00, 180.00, -8.00], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "antarctica", "canonical_name": "Antarctica", "entity_type": "continent", "summary": "The southernmost continent, almost entirely covered by the Antarctic ice sheet and the coldest, driest and windiest on Earth.", "prominence": 72,
+      "sources": ["natural-earth"],
+      "geometry": { "point": [0.00, -82.00], "bbox": [-180.00, -90.00, 180.00, -60.00], "approximate": true, "source": "natural-earth" },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Coldest, driest and windiest continent; classified as a desert", "source": "natural-earth" } ] },
+
+    { "slug": "sri-lanka", "canonical_name": "Sri Lanka", "entity_type": "country", "summary": "An island country south-east of India, separated from it by the Palk Strait and the Gulf of Mannar.", "country_code": "LK", "prominence": 70,
+      "aliases": ["Ceylon", "Democratic Socialist Republic of Sri Lanka"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["CONT-AS"] },
+      "geometry": { "polygon": [[[79.70,8.20],[80.20,9.80],[81.20,8.50],[81.90,7.20],[81.50,6.20],[80.30,5.95],[79.75,7.00],[79.70,8.20]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "nile-river", "canonical_name": "Nile", "entity_type": "river", "summary": "One of the longest rivers in the world, flowing north from the East African lakes and the Ethiopian highlands to the Mediterranean.", "prominence": 90,
+      "aliases": ["Nile River", "River Nile"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["EG", "UG"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 6650, "unit": "km", "source": "natural-earth" }, { "key": "tributaries", "label": "Main branches", "text": "The White Nile and the Blue Nile, which join at Khartoum", "source": "ncert-geography" } ],
+      "geometry": { "line": [[32.90,-1.00],[32.00,3.00],[31.70,7.00],[32.00,12.00],[32.53,15.60],[32.70,19.00],[32.90,24.10],[32.50,27.00],[31.20,30.05],[31.00,31.50]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "amazon-river", "canonical_name": "Amazon", "entity_type": "river", "summary": "The largest river in the world by discharge volume, draining the Amazon rainforest across South America into the Atlantic.", "prominence": 92,
+      "aliases": ["Amazon River", "Rio Amazonas"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["BR", "PE"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Largest river in the world by discharge volume", "source": "natural-earth" }, { "key": "length_km", "label": "Length", "numeric": 6400, "unit": "km", "source": "natural-earth" } ],
+      "geometry": { "line": [[-73.00,-10.50],[-74.00,-8.00],[-73.25,-3.75],[-70.00,-4.20],[-65.00,-3.80],[-60.02,-3.10],[-56.00,-2.50],[-52.00,-1.50],[-49.50,-0.50]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "mississippi-river", "canonical_name": "Mississippi", "entity_type": "river", "summary": "The principal river of North America, flowing from Lake Itasca in Minnesota to a large delta on the Gulf of Mexico.", "prominence": 76,
+      "aliases": ["Mississippi River"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["US"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 3766, "unit": "km", "source": "natural-earth" } ],
+      "geometry": { "line": [[-95.20,47.20],[-93.00,44.90],[-91.20,41.50],[-90.60,39.70],[-90.20,38.60],[-90.10,36.50],[-90.05,35.15],[-91.00,32.50],[-91.20,30.90],[-90.07,29.95],[-89.25,29.15]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "yangtze-river", "canonical_name": "Yangtze", "entity_type": "river", "summary": "The longest river in Asia, rising on the Tibetan Plateau and flowing east across China to the East China Sea at Shanghai.", "prominence": 82,
+      "aliases": ["Yangtze River", "Chang Jiang", "Changjiang"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["CN"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Longest river in Asia and third-longest in the world", "source": "natural-earth" }, { "key": "length_km", "label": "Length", "numeric": 6300, "unit": "km", "source": "natural-earth" } ],
+      "geometry": { "line": [[90.90,33.50],[95.00,33.00],[99.00,30.00],[102.00,28.50],[104.50,29.00],[106.55,29.56],[110.00,30.50],[114.30,30.60],[117.50,31.00],[121.50,31.40]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "danube-river", "canonical_name": "Danube", "entity_type": "river", "summary": "Europe's second-longest river, flowing from the Black Forest through ten countries to a delta on the Black Sea.", "prominence": 72,
+      "aliases": ["Danube River", "Donau"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["DE", "AT"] },
+      "facts": [ { "key": "countries", "label": "Countries", "text": "Flows through or borders ten countries, more than any other river", "source": "natural-earth" } ],
+      "geometry": { "line": [[8.20,48.10],[11.00,48.80],[13.50,48.60],[16.37,48.21],[19.05,47.50],[20.46,44.82],[22.50,44.00],[25.50,43.80],[28.00,44.80],[29.60,45.20]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "congo-river", "canonical_name": "Congo", "entity_type": "river", "summary": "The deepest river in the world and the second-longest in Africa, crossing the equator twice on its way to the Atlantic.", "prominence": 70,
+      "aliases": ["Congo River", "Zaire River"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["CD"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Deepest river in the world; crosses the equator twice", "source": "natural-earth" } ],
+      "geometry": { "line": [[26.00,-11.00],[27.00,-7.00],[25.50,-3.00],[21.00,-1.00],[18.00,-3.00],[16.20,-4.30],[13.50,-5.80],[12.30,-6.05]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "volga-river", "canonical_name": "Volga", "entity_type": "river", "summary": "The longest river in Europe, draining western Russia into the landlocked Caspian Sea.", "prominence": 68,
+      "aliases": ["Volga River"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["RU"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Longest river in Europe", "source": "natural-earth" } ],
+      "geometry": { "line": [[32.50,57.20],[37.00,57.00],[44.00,56.30],[47.50,54.00],[48.50,50.50],[47.00,47.00],[47.50,45.80]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "rhine-river", "canonical_name": "Rhine", "entity_type": "river", "summary": "A major western European river running from the Swiss Alps to the North Sea, one of the busiest waterways in the world.", "prominence": 62,
+      "aliases": ["Rhine River", "Rhein"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["CH", "DE"] },
+      "geometry": { "line": [[9.00,46.60],[8.60,47.60],[7.60,48.60],[7.60,50.00],[6.90,51.20],[5.80,51.90],[4.20,51.95]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "mekong-river", "canonical_name": "Mekong", "entity_type": "river", "summary": "A major trans-boundary river of South-East Asia, rising on the Tibetan Plateau and reaching the South China Sea through a large delta in Vietnam.", "prominence": 70,
+      "aliases": ["Mekong River", "Lancang"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["CN", "MM"] },
+      "geometry": { "line": [[94.70,33.50],[98.00,31.00],[100.00,25.00],[100.50,20.00],[102.60,17.90],[105.80,15.10],[105.00,11.60],[106.70,10.50]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "murray-river", "canonical_name": "Murray", "entity_type": "river", "summary": "Australia's longest river, draining the western slopes of the Great Dividing Range into the Southern Ocean.", "prominence": 58,
+      "aliases": ["Murray River"], "sources": ["natural-earth"],
+      "admin_regions": { "flows_through": ["AU"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Longest river in Australia", "source": "natural-earth" } ],
+      "geometry": { "line": [[148.00,-36.30],[145.00,-35.80],[142.00,-34.20],[140.00,-34.10],[139.30,-35.50],[139.30,-35.95]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "andes", "canonical_name": "Andes", "entity_type": "mountain_range", "summary": "The longest continental mountain range in the world, running the length of western South America.", "prominence": 88,
+      "aliases": ["Andes Mountains", "Cordillera de los Andes"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["CONT-SA"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Longest continental mountain range in the world, about 7,000 km", "source": "natural-earth" }, { "key": "highest_point", "label": "Highest point", "text": "Aconcagua (6,961 m)", "source": "natural-earth" } ],
+      "geometry": { "polygon": [[[-70.50,10.50],[-72.00,4.00],[-74.50,-2.00],[-70.00,-14.00],[-65.50,-22.00],[-67.50,-32.00],[-70.50,-42.00],[-72.00,-52.00],[-73.50,-52.00],[-72.00,-42.00],[-71.50,-32.00],[-69.50,-22.00],[-76.00,-12.00],[-78.50,-2.00],[-76.00,4.00],[-72.50,10.50],[-70.50,10.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "rocky-mountains", "canonical_name": "Rocky Mountains", "entity_type": "mountain_range", "summary": "A major mountain system of western North America, forming the continental divide from British Columbia to New Mexico.", "prominence": 80,
+      "aliases": ["Rockies", "The Rockies"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["US", "CA"] },
+      "geometry": { "polygon": [[[-114.00,59.00],[-110.00,50.00],[-105.50,42.00],[-105.00,35.00],[-108.50,35.00],[-111.50,42.00],[-115.00,50.00],[-121.00,59.00],[-114.00,59.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "alps", "canonical_name": "Alps", "entity_type": "mountain_range", "summary": "The highest and most extensive mountain range entirely within Europe, arcing across eight countries.", "prominence": 82,
+      "aliases": ["The Alps", "European Alps"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["CH", "IT", "FR", "AT"] },
+      "facts": [ { "key": "highest_point", "label": "Highest point", "text": "Mont Blanc (4,808 m)", "source": "natural-earth" } ],
+      "geometry": { "polygon": [[[6.00,46.40],[8.00,47.20],[11.00,47.50],[14.00,47.50],[16.00,47.20],[15.50,46.50],[12.00,46.00],[9.00,45.50],[6.50,45.00],[6.00,46.40]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "atlas-mountains", "canonical_name": "Atlas Mountains", "entity_type": "mountain_range", "summary": "A range across north-western Africa separating the Mediterranean and Atlantic coasts from the Sahara.", "prominence": 68,
+      "aliases": ["Atlas Range", "Atlas"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["MA"] },
+      "geometry": { "polygon": [[[-9.50,31.50],[-6.00,32.00],[-2.00,34.00],[2.00,35.50],[8.00,36.50],[9.00,35.80],[4.00,34.50],[-1.00,32.80],[-5.50,30.80],[-9.50,30.50],[-9.50,31.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "ural-mountains", "canonical_name": "Ural Mountains", "entity_type": "mountain_range", "summary": "A north-south range in Russia conventionally taken as the boundary between Europe and Asia.", "prominence": 70,
+      "aliases": ["Urals", "Ural Range"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["RU"] },
+      "facts": [ { "key": "significance", "label": "Significance", "text": "Conventional boundary between Europe and Asia", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[59.00,68.00],[61.00,62.00],[59.50,56.00],[58.50,51.00],[61.00,51.00],[61.50,56.50],[63.50,62.00],[62.00,68.50],[59.00,68.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "great-dividing-range", "canonical_name": "Great Dividing Range", "entity_type": "mountain_range", "summary": "Australia's most substantial mountain range, running along the entire eastern coast and separating coastal from inland drainage.", "prominence": 64,
+      "aliases": ["Eastern Highlands", "Great Divide"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["AU"] },
+      "geometry": { "polygon": [[[145.50,-16.00],[148.50,-21.00],[152.00,-27.00],[150.00,-33.00],[147.50,-37.50],[145.50,-38.00],[147.50,-34.00],[149.50,-28.00],[146.50,-21.00],[144.50,-16.50],[145.50,-16.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "hindu-kush", "canonical_name": "Hindu Kush", "entity_type": "mountain_range", "summary": "A range stretching from central Afghanistan into northern Pakistan, west of the Karakoram, historically crossed by the Khyber route.", "prominence": 68,
+      "aliases": ["Hindukush", "Hindu Kush Range"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["AF", "PK"] },
+      "geometry": { "polygon": [[[69.00,36.50],[71.50,36.30],[74.00,36.80],[73.50,35.50],[71.00,34.80],[68.50,35.20],[69.00,36.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "zagros-mountains", "canonical_name": "Zagros Mountains", "entity_type": "mountain_range", "summary": "A long fold-mountain belt running north-west to south-east across Iran, formed by the collision of the Arabian and Eurasian plates.", "prominence": 60,
+      "aliases": ["Zagros", "Zagros Range"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["IR"] },
+      "geometry": { "polygon": [[[45.50,37.50],[48.00,35.00],[52.00,31.00],[56.50,27.50],[58.00,26.80],[54.50,28.50],[50.50,32.00],[47.00,35.50],[44.50,37.00],[45.50,37.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "tibetan-plateau", "canonical_name": "Tibetan Plateau", "entity_type": "plateau", "summary": "The highest and largest plateau in the world, the 'Roof of the World', source of most of Asia's great rivers.", "prominence": 82,
+      "aliases": ["Tibet Plateau", "Roof of the World", "Qinghai-Tibet Plateau"], "sources": ["natural-earth", "ncert-geography"],
+      "admin_regions": { "located_in": ["CN"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Highest and largest plateau in the world", "source": "natural-earth" }, { "key": "significance", "label": "Significance", "text": "Source region of the Indus, Brahmaputra, Sutlej, Yangtze and Mekong", "source": "ncert-geography" } ],
+      "geometry": { "point": [88.00, 32.50], "bbox": [77.00, 27.00, 104.00, 37.00], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "great-plains", "canonical_name": "Great Plains", "entity_type": "plain", "summary": "A broad expanse of flat grassland east of the Rocky Mountains in North America.", "prominence": 58,
+      "aliases": ["North American Great Plains"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["US", "CA"] },
+      "geometry": { "point": [-100.00, 41.00], "bbox": [-106.00, 29.00, -96.00, 53.00], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "sahara-desert", "canonical_name": "Sahara", "entity_type": "desert", "summary": "The largest hot desert in the world, covering most of North Africa.", "prominence": 88,
+      "aliases": ["Sahara Desert", "The Sahara"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["CONT-AF"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Largest hot desert in the world", "source": "natural-earth" }, { "key": "area_sq_km", "label": "Area", "numeric": 9200000, "unit": "km²", "source": "natural-earth" } ],
+      "geometry": { "polygon": [[[-17.00,21.00],[-5.00,27.00],[10.00,32.00],[25.00,31.00],[35.00,24.00],[33.00,15.00],[20.00,15.00],[5.00,15.00],[-10.00,16.00],[-17.00,21.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "gobi-desert", "canonical_name": "Gobi Desert", "entity_type": "desert", "summary": "A large cold desert on the Mongolia-China border, lying in the rain shadow of the Himalaya.", "prominence": 74,
+      "aliases": ["Gobi", "The Gobi"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["CN"] },
+      "facts": [ { "key": "type", "label": "Type", "text": "Cold desert, formed in the rain shadow of the Himalaya", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[88.00,45.00],[98.00,46.50],[110.00,45.00],[116.00,42.50],[110.00,40.00],[100.00,39.50],[92.00,41.50],[88.00,45.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "atacama-desert", "canonical_name": "Atacama Desert", "entity_type": "desert", "summary": "The driest non-polar desert on Earth, on the Pacific coast of northern Chile.", "prominence": 72,
+      "aliases": ["Atacama"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["CL"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Driest non-polar desert on Earth", "source": "natural-earth" } ],
+      "geometry": { "polygon": [[[-70.50,-18.00],[-69.00,-22.00],[-68.50,-26.00],[-69.50,-28.00],[-70.80,-26.00],[-71.00,-22.00],[-70.50,-18.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "kalahari-desert", "canonical_name": "Kalahari Desert", "entity_type": "desert", "summary": "A large semi-arid sandy savanna in southern Africa spanning Botswana, Namibia and South Africa.", "prominence": 66,
+      "aliases": ["Kalahari"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["ZA"] },
+      "geometry": { "polygon": [[[19.50,-19.00],[25.50,-18.50],[26.50,-24.00],[25.00,-28.00],[21.00,-28.50],[19.00,-24.00],[19.50,-19.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "arabian-desert", "canonical_name": "Arabian Desert", "entity_type": "desert", "summary": "A vast desert covering most of the Arabian Peninsula, including the Rub' al Khali or Empty Quarter.", "prominence": 70,
+      "aliases": ["Arabian Desert", "Rub al Khali"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["SA"] },
+      "geometry": { "polygon": [[[38.00,30.00],[46.00,30.50],[52.00,24.00],[55.00,20.50],[50.00,17.00],[44.00,17.00],[39.50,22.00],[38.00,30.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "pacific-ocean", "canonical_name": "Pacific Ocean", "entity_type": "ocean", "summary": "The largest and deepest ocean on Earth, containing the Mariana Trench and spanning the antimeridian.", "prominence": 92,
+      "aliases": ["The Pacific"], "sources": ["gebco"],
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Largest and deepest ocean on Earth", "source": "gebco" }, { "key": "deepest_point", "label": "Deepest point", "text": "Challenger Deep in the Mariana Trench, about 10,935 m", "source": "gebco" } ],
+      "geometry": { "point": [-160.00, 0.00], "bbox": [120.00, -60.00, -70.00, 65.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "atlantic-ocean", "canonical_name": "Atlantic Ocean", "entity_type": "ocean", "summary": "The world's second-largest ocean, separating the Americas from Europe and Africa and bisected by the Mid-Atlantic Ridge.", "prominence": 88,
+      "aliases": ["The Atlantic"], "sources": ["gebco"],
+      "geometry": { "point": [-30.00, 0.00], "bbox": [-70.00, -60.00, 20.00, 68.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "arctic-ocean", "canonical_name": "Arctic Ocean", "entity_type": "ocean", "summary": "The smallest and shallowest ocean, centred on the North Pole and largely covered by sea ice.", "prominence": 78,
+      "aliases": ["The Arctic Ocean"], "sources": ["gebco"],
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Smallest and shallowest of the world's oceans", "source": "gebco" } ],
+      "geometry": { "point": [0.00, 85.00], "bbox": [-180.00, 66.00, 180.00, 90.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "southern-ocean", "canonical_name": "Southern Ocean", "entity_type": "ocean", "summary": "The ocean encircling Antarctica, defined by the Antarctic Circumpolar Current.", "prominence": 70,
+      "aliases": ["Antarctic Ocean", "Austral Ocean"], "sources": ["gebco"],
+      "geometry": { "point": [0.00, -65.00], "bbox": [-180.00, -78.00, 180.00, -55.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "mediterranean-sea", "canonical_name": "Mediterranean Sea", "entity_type": "sea", "summary": "An almost landlocked sea between Europe, Africa and Asia, connected to the Atlantic by the Strait of Gibraltar.", "prominence": 82,
+      "aliases": ["The Mediterranean", "Mediterranean"], "sources": ["gebco"],
+      "geometry": { "point": [18.00, 35.00], "bbox": [-6.00, 30.00, 36.50, 46.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "red-sea", "canonical_name": "Red Sea", "entity_type": "sea", "summary": "A narrow sea between Africa and Arabia, linked to the Mediterranean by the Suez Canal and to the Indian Ocean by Bab-el-Mandeb.", "prominence": 76,
+      "sources": ["gebco"],
+      "geometry": { "point": [38.00, 20.00], "bbox": [32.00, 12.00, 44.00, 30.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "black-sea", "canonical_name": "Black Sea", "entity_type": "sea", "summary": "An inland sea between Europe and Asia, connected to the Mediterranean through the Bosphorus and the Dardanelles.", "prominence": 72,
+      "sources": ["gebco"],
+      "geometry": { "point": [34.00, 43.00], "bbox": [27.00, 40.00, 42.00, 47.50], "approximate": true, "source": "gebco" } },
+
+    { "slug": "south-china-sea", "canonical_name": "South China Sea", "entity_type": "sea", "summary": "A marginal sea of the western Pacific, one of the world's busiest shipping corridors.", "prominence": 74,
+      "sources": ["gebco"],
+      "geometry": { "point": [114.00, 13.00], "bbox": [105.00, 0.00, 122.00, 23.50], "approximate": true, "source": "gebco" } },
+
+    { "slug": "caribbean-sea", "canonical_name": "Caribbean Sea", "entity_type": "sea", "summary": "A tropical sea of the western Atlantic, bounded by the Greater and Lesser Antilles and the coasts of Central and South America.", "prominence": 66,
+      "sources": ["gebco"],
+      "geometry": { "point": [-75.00, 15.00], "bbox": [-89.00, 8.00, -60.00, 22.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "strait-of-hormuz", "canonical_name": "Strait of Hormuz", "entity_type": "strait", "summary": "A narrow strait connecting the Persian Gulf with the Gulf of Oman, through which a large share of world seaborne oil passes.", "prominence": 80,
+      "aliases": ["Hormuz Strait"], "sources": ["gebco"],
+      "admin_regions": { "located_in": ["IR", "OM", "AE"] },
+      "facts": [ { "key": "connects", "label": "Connects", "text": "The Persian Gulf with the Gulf of Oman and the Arabian Sea", "source": "gebco" }, { "key": "significance", "label": "Significance", "text": "One of the world's most strategically important oil chokepoints", "source": "gebco" } ],
+      "geometry": { "point": [56.50, 26.60], "bbox": [55.50, 25.80, 57.50, 27.20], "approximate": true, "source": "gebco" } },
+
+    { "slug": "strait-of-malacca", "canonical_name": "Strait of Malacca", "entity_type": "strait", "summary": "A long, narrow strait between the Malay Peninsula and Sumatra linking the Indian and Pacific Oceans.", "prominence": 80,
+      "aliases": ["Malacca Strait", "Straits of Malacca"], "sources": ["gebco"],
+      "admin_regions": { "located_in": ["MY", "ID"] },
+      "facts": [ { "key": "connects", "label": "Connects", "text": "The Andaman Sea (Indian Ocean) with the South China Sea (Pacific Ocean)", "source": "gebco" }, { "key": "significance", "label": "Significance", "text": "Shortest sea route between the Indian Ocean and East Asia; a major shipping chokepoint", "source": "gebco" } ],
+      "geometry": { "point": [100.50, 3.00], "bbox": [97.50, 1.00, 104.00, 6.50], "approximate": true, "source": "gebco" } },
+
+    { "slug": "strait-of-gibraltar", "canonical_name": "Strait of Gibraltar", "entity_type": "strait", "summary": "The narrow strait connecting the Atlantic Ocean with the Mediterranean Sea between Spain and Morocco.", "prominence": 76,
+      "aliases": ["Gibraltar Strait"], "sources": ["gebco"],
+      "admin_regions": { "located_in": ["MA"] },
+      "facts": [ { "key": "connects", "label": "Connects", "text": "The Atlantic Ocean with the Mediterranean Sea", "source": "gebco" } ],
+      "geometry": { "point": [-5.60, 35.95], "bbox": [-6.00, 35.70, -5.20, 36.20], "approximate": true, "source": "gebco" } },
+
+    { "slug": "bosphorus", "canonical_name": "Bosphorus", "entity_type": "strait", "summary": "A narrow strait through Istanbul connecting the Black Sea with the Sea of Marmara, separating Europe from Asia.", "prominence": 74,
+      "aliases": ["Bosporus", "Strait of Istanbul"], "sources": ["gebco"],
+      "admin_regions": { "located_in": ["TR"] },
+      "facts": [ { "key": "connects", "label": "Connects", "text": "The Black Sea with the Sea of Marmara", "source": "gebco" }, { "key": "significance", "label": "Significance", "text": "Forms part of the continental boundary between Europe and Asia", "source": "ncert-geography" } ],
+      "geometry": { "point": [29.07, 41.10], "bbox": [28.90, 40.95, 29.25, 41.30], "approximate": true, "source": "gebco" } },
+
+    { "slug": "bering-strait", "canonical_name": "Bering Strait", "entity_type": "strait", "summary": "A strait between Russia and Alaska connecting the Pacific and Arctic Oceans, and the conventional boundary between Asia and North America.", "prominence": 72,
+      "sources": ["gebco"],
+      "admin_regions": { "located_in": ["RU", "US"] },
+      "facts": [ { "key": "connects", "label": "Connects", "text": "The Pacific Ocean (Bering Sea) with the Arctic Ocean (Chukchi Sea)", "source": "gebco" } ],
+      "geometry": { "point": [-169.00, 65.80], "bbox": [-172.00, 65.00, -166.00, 67.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "bab-el-mandeb", "canonical_name": "Bab-el-Mandeb", "entity_type": "strait", "summary": "A strait between the Arabian Peninsula and the Horn of Africa, linking the Red Sea with the Gulf of Aden.", "prominence": 68,
+      "aliases": ["Bab el Mandeb", "Bab-el-Mandab", "Gate of Tears"], "sources": ["gebco"],
+      "facts": [ { "key": "connects", "label": "Connects", "text": "The Red Sea with the Gulf of Aden and the Arabian Sea", "source": "gebco" } ],
+      "geometry": { "point": [43.35, 12.60], "bbox": [43.00, 12.20, 43.80, 13.20], "approximate": true, "source": "gebco" } },
+
+    { "slug": "strait-of-magellan", "canonical_name": "Strait of Magellan", "entity_type": "strait", "summary": "A navigable sea route through southern Chile separating mainland South America from Tierra del Fuego.", "prominence": 62,
+      "aliases": ["Magellan Strait", "Estrecho de Magallanes"], "sources": ["gebco"],
+      "admin_regions": { "located_in": ["CL"] },
+      "geometry": { "point": [-71.00, -53.50], "bbox": [-75.00, -54.50, -68.00, -52.30], "approximate": true, "source": "gebco" } },
+
+    { "slug": "suez-canal", "canonical_name": "Suez Canal", "entity_type": "channel", "summary": "An artificial sea-level waterway in Egypt connecting the Mediterranean Sea with the Red Sea, opened in 1869.", "prominence": 80,
+      "aliases": ["Suez"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["EG"] },
+      "facts": [ { "key": "opened", "label": "Opened", "numeric": 1869, "unit": "", "source": "natural-earth" }, { "key": "connects", "label": "Connects", "text": "The Mediterranean Sea with the Red Sea, avoiding the route around Africa", "source": "natural-earth" } ],
+      "geometry": { "line": [[32.35,31.26],[32.32,30.60],[32.55,30.10],[32.57,29.93]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "panama-canal", "canonical_name": "Panama Canal", "entity_type": "channel", "summary": "An artificial waterway across the Isthmus of Panama connecting the Atlantic and Pacific Oceans, opened in 1914.", "prominence": 78,
+      "aliases": ["Panama"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["PA"] },
+      "facts": [ { "key": "opened", "label": "Opened", "numeric": 1914, "unit": "", "source": "natural-earth" }, { "key": "connects", "label": "Connects", "text": "The Caribbean Sea (Atlantic) with the Pacific Ocean", "source": "natural-earth" } ],
+      "geometry": { "line": [[-79.92,9.37],[-79.80,9.20],[-79.68,9.05],[-79.57,8.93]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "caspian-sea", "canonical_name": "Caspian Sea", "entity_type": "lake", "summary": "The largest inland body of water on Earth, a landlocked endorheic basin bordered by five countries.", "prominence": 80,
+      "aliases": ["Caspian"], "sources": ["natural-earth"],
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Largest inland body of water in the world", "source": "natural-earth" }, { "key": "classification", "label": "Classification", "text": "Endorheic (landlocked); classified as the world's largest lake despite its name", "source": "ncert-geography" } ],
+      "geometry": { "point": [50.50, 41.50], "bbox": [46.50, 36.50, 54.50, 47.20], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "dead-sea", "canonical_name": "Dead Sea", "entity_type": "lake", "summary": "A hypersaline lake between Jordan and Israel whose shore is the lowest land elevation on Earth.", "prominence": 78,
+      "sources": ["natural-earth"],
+      "facts": [ { "key": "elevation_m", "label": "Surface elevation", "numeric": -430, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Lowest land elevation on Earth; one of the saltiest water bodies", "source": "natural-earth" } ],
+      "geometry": { "point": [35.50, 31.50], "bbox": [35.30, 31.00, 35.65, 31.80], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "lake-victoria", "canonical_name": "Lake Victoria", "entity_type": "lake", "summary": "Africa's largest lake and the chief reservoir of the Nile, shared by Tanzania, Uganda and Kenya.", "prominence": 74,
+      "aliases": ["Victoria Nyanza"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["TZ", "UG", "KE"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Largest lake in Africa and largest tropical lake in the world", "source": "natural-earth" } ],
+      "geometry": { "polygon": [[[31.90,-0.30],[31.80,-2.00],[33.00,-2.70],[34.20,-1.50],[34.00,0.10],[32.90,0.40],[31.90,-0.30]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "lake-superior", "canonical_name": "Lake Superior", "entity_type": "lake", "summary": "The largest freshwater lake in the world by surface area, the westernmost of North America's Great Lakes.", "prominence": 72,
+      "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["US", "CA"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Largest freshwater lake in the world by surface area", "source": "natural-earth" } ],
+      "geometry": { "polygon": [[[-92.00,46.70],[-90.00,48.20],[-86.00,48.80],[-84.40,46.90],[-86.50,46.50],[-90.00,46.60],[-92.00,46.70]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "lake-baikal", "canonical_name": "Lake Baikal", "entity_type": "lake", "summary": "The deepest and oldest freshwater lake in the world, in southern Siberia, holding about a fifth of unfrozen surface fresh water.", "prominence": 78,
+      "aliases": ["Baikal"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["RU"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Deepest and oldest freshwater lake in the world", "source": "natural-earth" }, { "key": "depth_m", "label": "Maximum depth", "numeric": 1642, "unit": "m", "source": "natural-earth" } ],
+      "geometry": { "polygon": [[[103.70,51.70],[106.50,52.80],[108.50,54.50],[109.90,55.80],[109.30,55.90],[107.50,54.20],[105.00,52.50],[103.60,51.80],[103.70,51.70]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "lake-titicaca", "canonical_name": "Lake Titicaca", "entity_type": "lake", "summary": "The highest large navigable lake in the world, on the Altiplano between Peru and Bolivia.", "prominence": 68,
+      "aliases": ["Titicaca"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["PE", "BO"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 3812, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Highest large navigable lake in the world", "source": "natural-earth" } ],
+      "geometry": { "polygon": [[[-69.90,-15.20],[-69.00,-15.60],[-68.50,-16.30],[-69.10,-16.50],[-69.80,-16.00],[-70.00,-15.50],[-69.90,-15.20]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "greenland", "canonical_name": "Greenland", "entity_type": "island", "summary": "The world's largest island, between the Arctic and Atlantic Oceans, almost entirely covered by an ice sheet.", "country_code": "GL", "prominence": 76,
+      "aliases": ["Kalaallit Nunaat"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["CONT-NA"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Largest island in the world", "source": "natural-earth" } ],
+      "geometry": { "point": [-42.00, 72.00], "bbox": [-73.00, 59.80, -11.00, 83.60], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "madagascar", "canonical_name": "Madagascar", "entity_type": "island", "summary": "The world's fourth-largest island, in the Indian Ocean off south-eastern Africa, with exceptionally high endemism.", "country_code": "MG", "prominence": 70,
+      "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["CONT-AF"] },
+      "geometry": { "point": [46.80, -18.80], "bbox": [43.20, -25.60, 50.50, -11.90], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "borneo", "canonical_name": "Borneo", "entity_type": "island", "summary": "The world's third-largest island, shared by Indonesia, Malaysia and Brunei and straddling the equator.", "prominence": 68,
+      "aliases": ["Kalimantan"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["ID", "MY"] },
+      "geometry": { "point": [114.00, 0.50], "bbox": [108.80, -4.20, 119.30, 7.40], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "java", "canonical_name": "Java", "entity_type": "island", "summary": "The most populous island in the world, in Indonesia, formed largely of volcanic arcs.", "country_code": "ID", "prominence": 66,
+      "aliases": ["Jawa"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["ID"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Most populous island in the world", "source": "natural-earth" } ],
+      "geometry": { "point": [110.00, -7.50], "bbox": [105.00, -8.80, 114.60, -5.80], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "mount-kilimanjaro", "canonical_name": "Mount Kilimanjaro", "entity_type": "peak", "summary": "The highest mountain in Africa and the world's tallest free-standing mountain, a dormant volcano in Tanzania.", "country_code": "TZ", "prominence": 84,
+      "aliases": ["Kilimanjaro", "Uhuru Peak"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["TZ"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 5895, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Highest mountain in Africa and the tallest free-standing mountain in the world", "source": "natural-earth" } ],
+      "geometry": { "point": [37.3556, -3.0674], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "aconcagua", "canonical_name": "Aconcagua", "entity_type": "peak", "summary": "The highest mountain in the Americas and the highest outside Asia, in the Argentine Andes.", "country_code": "AR", "prominence": 78,
+      "aliases": ["Cerro Aconcagua"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["AR"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 6961, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Highest peak outside Asia", "source": "natural-earth" } ],
+      "geometry": { "point": [-70.0109, -32.6532], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "denali", "canonical_name": "Denali", "entity_type": "peak", "summary": "The highest mountain in North America, in the Alaska Range.", "country_code": "US", "prominence": 74,
+      "aliases": ["Mount McKinley", "Mount Denali"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["US"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 6190, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Highest mountain in North America", "source": "natural-earth" } ],
+      "geometry": { "point": [-151.0063, 63.0695], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "mont-blanc", "canonical_name": "Mont Blanc", "entity_type": "peak", "summary": "The highest mountain in the Alps and in Western Europe, on the France-Italy border.", "prominence": 74,
+      "aliases": ["Monte Bianco"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["FR", "IT"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 4808, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Highest peak in the Alps and Western Europe", "source": "natural-earth" } ],
+      "geometry": { "point": [6.8652, 45.8326], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "mount-elbrus", "canonical_name": "Mount Elbrus", "entity_type": "peak", "summary": "The highest mountain in Europe, a dormant volcano in the Caucasus of southern Russia.", "country_code": "RU", "prominence": 72,
+      "aliases": ["Elbrus"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["RU"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 5642, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Highest mountain in Europe", "source": "natural-earth" } ],
+      "geometry": { "point": [42.4453, 43.3499], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "mount-fuji", "canonical_name": "Mount Fuji", "entity_type": "peak", "summary": "Japan's highest mountain, an active stratovolcano and a UNESCO World Heritage cultural site.", "country_code": "JP", "prominence": 76,
+      "aliases": ["Fujisan", "Fuji", "Fujiyama"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["JP"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 3776, "unit": "m", "source": "natural-earth" }, { "key": "type", "label": "Type", "text": "Active stratovolcano", "source": "natural-earth" } ],
+      "geometry": { "point": [138.7274, 35.3606], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "vinson-massif", "canonical_name": "Vinson Massif", "entity_type": "peak", "summary": "The highest mountain in Antarctica, in the Sentinel Range of the Ellsworth Mountains.", "prominence": 58,
+      "aliases": ["Mount Vinson", "Vinson"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["CONT-AN"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 4892, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Highest mountain in Antarctica", "source": "natural-earth" } ],
+      "geometry": { "point": [-85.6170, -78.5254], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "puncak-jaya", "canonical_name": "Puncak Jaya", "entity_type": "peak", "summary": "The highest island peak in the world, in the Sudirman Range of Papua, Indonesia.", "country_code": "ID", "prominence": 58,
+      "aliases": ["Carstensz Pyramid", "Puncak Jaya Peak"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["ID"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 4884, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Highest island peak in the world and highest in Oceania", "source": "natural-earth" } ],
+      "geometry": { "point": [137.1597, -4.0784], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "angel-falls", "canonical_name": "Angel Falls", "entity_type": "waterfall", "summary": "The world's tallest uninterrupted waterfall, dropping from the Auyán-tepui in Venezuela.", "country_code": "VE", "prominence": 76,
+      "aliases": ["Salto Angel", "Kerepakupai Meru"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["VE"] },
+      "facts": [ { "key": "height_m", "label": "Height", "numeric": 979, "unit": "m", "source": "natural-earth" }, { "key": "superlative", "label": "Superlative", "text": "Tallest uninterrupted waterfall in the world", "source": "natural-earth" } ],
+      "geometry": { "point": [-62.5356, 5.9701], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "victoria-falls", "canonical_name": "Victoria Falls", "entity_type": "waterfall", "summary": "A vast curtain of falling water on the Zambezi at the Zambia-Zimbabwe border, known locally as Mosi-oa-Tunya.", "prominence": 76,
+      "aliases": ["Mosi-oa-Tunya", "Mosi oa Tunya"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["ZM", "ZW"] },
+      "facts": [ { "key": "height_m", "label": "Height", "numeric": 108, "unit": "m", "source": "natural-earth" }, { "key": "local_name", "label": "Local name", "text": "Mosi-oa-Tunya, 'the smoke that thunders'", "source": "natural-earth" } ],
+      "geometry": { "point": [25.8572, -17.9243], "approximate": false, "source": "natural-earth" } },
+
+    { "slug": "niagara-falls", "canonical_name": "Niagara Falls", "entity_type": "waterfall", "summary": "A group of three waterfalls on the Niagara river at the United States-Canada border, with one of the highest flow rates in the world.", "prominence": 74,
+      "aliases": ["Niagara"], "sources": ["natural-earth"],
+      "admin_regions": { "located_in": ["US", "CA"] },
+      "facts": [ { "key": "height_m", "label": "Height", "numeric": 51, "unit": "m", "source": "natural-earth" }, { "key": "notable", "label": "Notable for", "text": "Among the highest flow rates of any waterfall in the world", "source": "natural-earth" } ],
+      "geometry": { "point": [-79.0747, 43.0828], "approximate": false, "source": "natural-earth" } }
+  ]
+}

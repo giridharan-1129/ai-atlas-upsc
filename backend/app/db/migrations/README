@@ -1,0 +1,9 @@
+Alembic migrations for the AI Geography Atlas.
+
+Run as a controlled release job, never automatically at API startup:
+
+    uv run alembic upgrade head
+
+The PostGIS, pg_trgm and unaccent extensions are created by
+db/init/01-extensions.sql when the database container is first provisioned,
+and are therefore assumed to exist by every migration here.

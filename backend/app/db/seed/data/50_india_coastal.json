@@ -1,0 +1,173 @@
+{
+  "note": "Indian coastal, marine and settlement features. City coordinates are real. Seas, gulfs, straits and channels are stored as a representative point plus a real bounding box - no invented maritime boundary is drawn. Coastlines are schematic polylines.",
+
+  "entities": [
+    { "slug": "bay-of-bengal", "canonical_name": "Bay of Bengal", "entity_type": "bay", "summary": "The world's largest bay, forming the north-eastern arm of the Indian Ocean and receiving the Ganga, Brahmaputra, Mahanadi, Godavari, Krishna and Kaveri rivers.", "prominence": 92,
+      "aliases": ["Bengal Bay"], "sources": ["gebco", "ncert-geography"],
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "The largest bay in the world", "source": "gebco" }, { "key": "bordering", "label": "Bordering countries", "text": "India, Bangladesh, Myanmar, Sri Lanka, Thailand and Indonesia", "source": "gebco" } ],
+      "geometry": { "point": [88.00, 15.00], "bbox": [78.00, 5.00, 95.00, 23.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "arabian-sea", "canonical_name": "Arabian Sea", "entity_type": "sea", "summary": "The north-western arm of the Indian Ocean, bounded by the Arabian Peninsula, Iran, Pakistan and India's west coast.", "prominence": 90,
+      "aliases": ["Sindhu Sagar"], "sources": ["gebco", "ncert-geography"],
+      "facts": [ { "key": "bordering", "label": "Bordering countries", "text": "India, Pakistan, Iran, Oman, Yemen, Somalia and the Maldives", "source": "gebco" }, { "key": "rivers", "label": "Major rivers draining into it", "text": "Indus, Narmada, Tapti and the Periyar", "source": "ncert-geography" } ],
+      "geometry": { "point": [65.00, 15.00], "bbox": [51.00, 0.00, 78.00, 25.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "indian-ocean", "canonical_name": "Indian Ocean", "entity_type": "ocean", "summary": "The world's third-largest ocean, and the only one named after a country, bounded by Africa, Asia, Australia and the Southern Ocean.", "prominence": 94,
+      "aliases": ["Hind Mahasagar"], "sources": ["gebco"],
+      "facts": [ { "key": "rank", "label": "Rank by area", "text": "Third-largest ocean in the world", "source": "gebco" }, { "key": "naming", "label": "Notable", "text": "The only ocean named after a country", "source": "ncert-geography" } ],
+      "geometry": { "point": [75.00, -20.00], "bbox": [20.00, -60.00, 120.00, 25.00], "approximate": true, "source": "gebco" } },
+
+    { "slug": "gulf-of-khambhat", "canonical_name": "Gulf of Khambhat", "entity_type": "gulf", "summary": "A funnel-shaped inlet of the Arabian Sea on the Gujarat coast receiving the Narmada, Tapti, Mahi and Sabarmati rivers, with some of the world's highest tidal ranges.", "country_code": "IN", "state_code": "IN-GJ", "prominence": 64,
+      "aliases": ["Gulf of Cambay", "Khambhat Gulf"], "sources": ["gebco", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-GJ"] },
+      "facts": [ { "key": "rivers", "label": "Rivers draining into it", "text": "Narmada, Tapti, Mahi and Sabarmati", "source": "ncert-geography" } ],
+      "geometry": { "point": [72.30, 21.40], "bbox": [71.80, 20.50, 72.90, 22.30], "approximate": true, "source": "gebco" } },
+
+    { "slug": "gulf-of-kutch", "canonical_name": "Gulf of Kutch", "entity_type": "gulf", "summary": "An inlet of the Arabian Sea separating the Kutch region from the Kathiawar peninsula, with India's first marine national park.", "country_code": "IN", "state_code": "IN-GJ", "prominence": 60,
+      "aliases": ["Gulf of Kachchh", "Kutch Gulf"], "sources": ["gebco"],
+      "admin_regions": { "located_in": ["IN-GJ"] },
+      "geometry": { "point": [69.50, 22.60], "bbox": [68.50, 22.20, 70.60, 23.20], "approximate": true, "source": "gebco" } },
+
+    { "slug": "gulf-of-mannar", "canonical_name": "Gulf of Mannar", "entity_type": "gulf", "summary": "A shallow bay between the south-eastern tip of India and western Sri Lanka, rich in coral reefs and pearl banks.", "prominence": 64,
+      "aliases": ["Mannar Gulf"], "sources": ["gebco"],
+      "admin_regions": { "located_in": ["IN-TN", "LK"] },
+      "facts": [ { "key": "notable", "label": "Notable for", "text": "Coral reefs, seagrass beds, dugongs and historic pearl fisheries", "source": "gebco" } ],
+      "geometry": { "point": [78.80, 8.80], "bbox": [78.00, 8.00, 79.50, 9.40], "approximate": true, "source": "gebco" } },
+
+    { "slug": "palk-strait", "canonical_name": "Palk Strait", "entity_type": "strait", "summary": "A shallow strait between Tamil Nadu and northern Sri Lanka, connecting the Bay of Bengal with the Gulf of Mannar past Adam's Bridge.", "prominence": 76,
+      "aliases": ["Palk Straits"], "sources": ["gebco", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-TN", "LK"] },
+      "facts": [ { "key": "connects", "label": "Connects", "text": "The Bay of Bengal with the Gulf of Mannar", "source": "gebco" }, { "key": "notable", "label": "Notable for", "text": "Shallow depths and the Adam's Bridge (Rama Setu) shoal chain", "source": "ncert-geography" } ],
+      "geometry": { "point": [79.60, 9.70], "bbox": [79.00, 9.00, 80.30, 10.30], "approximate": true, "source": "gebco" } },
+
+    { "slug": "ten-degree-channel", "canonical_name": "Ten Degree Channel", "entity_type": "channel", "summary": "A 150 km wide sea channel separating the Andaman Islands from the Nicobar Islands, along roughly the 10th parallel north.", "country_code": "IN", "state_code": "IN-AN", "prominence": 66,
+      "aliases": ["10 Degree Channel", "Ten Degree Passage"], "sources": ["gebco", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-AN"] },
+      "facts": [ { "key": "separates", "label": "Separates", "text": "The Andaman Islands from the Nicobar Islands", "source": "ncert-geography" }, { "key": "width_km", "label": "Width", "numeric": 150, "unit": "km", "source": "gebco" } ],
+      "geometry": { "point": [92.80, 10.00], "bbox": [92.00, 9.70, 94.00, 10.50], "approximate": true, "source": "gebco" } },
+
+    { "slug": "duncan-passage", "canonical_name": "Duncan Passage", "entity_type": "channel", "summary": "A strait between Rutland Island and Little Andaman in the Andaman group.", "country_code": "IN", "state_code": "IN-AN", "prominence": 42,
+      "aliases": ["Duncan Strait"], "sources": ["gebco"],
+      "admin_regions": { "located_in": ["IN-AN"] },
+      "geometry": { "point": [92.50, 11.00], "bbox": [92.20, 10.70, 93.00, 11.30], "approximate": true, "source": "gebco" } },
+
+    { "slug": "konkan-coast", "canonical_name": "Konkan Coast", "entity_type": "coastline", "summary": "The northern section of India's western coastal plain, between the Western Ghats and the Arabian Sea from Gujarat to Goa.", "country_code": "IN", "prominence": 58,
+      "aliases": ["Konkan", "Konkan Coastal Plain"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-MH", "IN-GA", "IN-GJ"] },
+      "geometry": { "line": [[72.80,20.70],[72.80,19.80],[72.87,19.00],[73.05,18.30],[73.25,17.40],[73.45,16.60],[73.70,15.80],[73.90,15.00]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "malabar-coast", "canonical_name": "Malabar Coast", "entity_type": "coastline", "summary": "The southern section of India's western coastal plain, covering the Kerala and southern Karnataka seaboard and its backwater lagoons.", "country_code": "IN", "prominence": 60,
+      "aliases": ["Malabar", "Malabar Coastal Plain"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-KL", "IN-KA"] },
+      "facts": [ { "key": "feature", "label": "Distinctive feature", "text": "Kayals - the backwater lagoons used for inland navigation and tourism", "source": "ncert-geography" } ],
+      "geometry": { "line": [[74.85,12.80],[74.98,12.50],[75.40,11.70],[75.78,11.25],[76.00,10.50],[76.26,9.93],[76.60,8.88],[77.10,8.30],[77.54,8.08]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "coromandel-coast", "canonical_name": "Coromandel Coast", "entity_type": "coastline", "summary": "The eastern coastal plain of Tamil Nadu and southern Andhra Pradesh, broad and deltaic, receiving most of its rain from the retreating monsoon.", "country_code": "IN", "prominence": 62,
+      "aliases": ["Coromandel", "Coromandel Coastal Plain"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-TN", "IN-AP", "IN-PY"] },
+      "facts": [ { "key": "rainfall", "label": "Rainfall", "text": "Receives most rainfall from the north-east (retreating) monsoon in October-December", "source": "ncert-geography" } ],
+      "geometry": { "line": [[80.30,13.50],[80.27,13.08],[80.00,12.30],[79.83,11.93],[79.85,11.20],[79.84,10.77],[79.60,10.30],[79.31,9.28]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "kathiawar-peninsula", "canonical_name": "Kathiawar Peninsula", "entity_type": "peninsula", "summary": "A large peninsula in Gujarat between the Gulf of Kutch and the Gulf of Khambhat, also known as Saurashtra.", "country_code": "IN", "state_code": "IN-GJ", "prominence": 54,
+      "aliases": ["Saurashtra", "Kathiawar", "Saurashtra Peninsula"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-GJ"] },
+      "geometry": { "polygon": [[[69.00,22.50],[69.20,21.60],[70.00,20.80],[71.20,20.75],[72.20,21.20],[72.60,22.30],[71.50,22.90],[70.00,22.90],[69.00,22.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "indian-peninsula", "canonical_name": "Indian Peninsula", "entity_type": "peninsula", "summary": "The triangular southern projection of India into the Indian Ocean, flanked by the Arabian Sea and the Bay of Bengal.", "country_code": "IN", "prominence": 72,
+      "aliases": ["Peninsular India", "Deccan Peninsula"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [78.00, 16.00], "bbox": [68.10, 8.00, 87.50, 23.50], "approximate": true, "source": "natural-earth" } },
+
+    { "slug": "andaman-islands", "canonical_name": "Andaman Islands", "entity_type": "archipelago", "summary": "The northern group of India's Bay of Bengal archipelago, separated from the Nicobars by the Ten Degree Channel.", "country_code": "IN", "state_code": "IN-AN", "prominence": 66,
+      "aliases": ["Andamans", "Andaman"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-AN"] },
+      "geometry": { "point": [92.75, 12.00], "bbox": [92.20, 10.50, 93.20, 13.70], "approximate": true, "source": "survey-of-india" } },
+
+    { "slug": "nicobar-islands", "canonical_name": "Nicobar Islands", "entity_type": "archipelago", "summary": "The southern group of India's Bay of Bengal archipelago, containing Indradhanush Dweep (Indira Point), India's southernmost point.", "country_code": "IN", "state_code": "IN-AN", "prominence": 60,
+      "aliases": ["Nicobars", "Nicobar"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-AN"] },
+      "facts": [ { "key": "southernmost", "label": "Southernmost point of India", "text": "Indira Point on Great Nicobar Island", "source": "survey-of-india" } ],
+      "geometry": { "point": [93.50, 8.00], "bbox": [92.70, 6.70, 94.00, 9.30], "approximate": true, "source": "survey-of-india" } },
+
+    { "slug": "majuli", "canonical_name": "Majuli", "entity_type": "island", "summary": "A large river island in the Brahmaputra in Assam, a centre of Vaishnavite Satra culture and India's first island district.", "country_code": "IN", "state_code": "IN-AS", "prominence": 56,
+      "aliases": ["Majuli Island"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-AS"] },
+      "facts": [ { "key": "notable", "label": "Notable for", "text": "One of the world's largest river islands and India's first island district", "source": "survey-of-india" } ],
+      "geometry": { "polygon": [[[94.00,26.90],[94.08,27.05],[94.28,27.04],[94.42,26.96],[94.30,26.86],[94.10,26.84],[94.00,26.90]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "barren-island", "canonical_name": "Barren Island", "entity_type": "island", "summary": "A small volcanic island in the Andaman Sea holding the only confirmed active volcano in South Asia.", "country_code": "IN", "state_code": "IN-AN", "prominence": 52,
+      "aliases": ["Barren Island Volcano"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-AN"] },
+      "facts": [ { "key": "notable", "label": "Notable for", "text": "The only confirmed active volcano in South Asia", "source": "survey-of-india" } ],
+      "geometry": { "point": [93.8580, 12.2780], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "new-delhi", "canonical_name": "New Delhi", "entity_type": "city", "summary": "The capital of India, on the west bank of the Yamuna within the National Capital Territory of Delhi.", "country_code": "IN", "state_code": "IN-DL", "prominence": 92,
+      "aliases": ["Delhi City", "Nayi Dilli"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-DL"] },
+      "facts": [ { "key": "role", "label": "Role", "text": "National capital of India", "source": "survey-of-india" }, { "key": "river", "label": "River", "text": "Yamuna", "source": "survey-of-india" } ],
+      "geometry": { "point": [77.2090, 28.6139], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "mumbai", "canonical_name": "Mumbai", "entity_type": "city", "summary": "India's financial capital and largest city, on a group of reclaimed islands on the Konkan coast of Maharashtra.", "country_code": "IN", "state_code": "IN-MH", "prominence": 90,
+      "aliases": ["Bombay"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-MH"] },
+      "geometry": { "point": [72.8777, 19.0760], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "kolkata", "canonical_name": "Kolkata", "entity_type": "city", "summary": "The capital of West Bengal, a major port on the Hooghly distributary of the Ganga.", "country_code": "IN", "state_code": "IN-WB", "prominence": 86,
+      "aliases": ["Calcutta"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-WB"] },
+      "geometry": { "point": [88.3639, 22.5726], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "chennai", "canonical_name": "Chennai", "entity_type": "city", "summary": "The capital of Tamil Nadu, a major port on the Coromandel Coast.", "country_code": "IN", "state_code": "IN-TN", "prominence": 84,
+      "aliases": ["Madras"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-TN"] },
+      "geometry": { "point": [80.2707, 13.0827], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "bengaluru", "canonical_name": "Bengaluru", "entity_type": "city", "summary": "The capital of Karnataka, on the Mysore Plateau at about 900 m elevation.", "country_code": "IN", "state_code": "IN-KA", "prominence": 84,
+      "aliases": ["Bangalore"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-KA"] },
+      "geometry": { "point": [77.5946, 12.9716], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "hyderabad", "canonical_name": "Hyderabad", "entity_type": "city", "summary": "The capital of Telangana, on the Deccan Plateau beside the Musi river.", "country_code": "IN", "state_code": "IN-TG", "prominence": 82,
+      "aliases": ["Bhagyanagar"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-TG"] },
+      "geometry": { "point": [78.4867, 17.3850], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "varanasi", "canonical_name": "Varanasi", "entity_type": "city", "summary": "An ancient city on the left bank of the Ganga in Uttar Pradesh, one of the oldest continuously inhabited cities in the world.", "country_code": "IN", "state_code": "IN-UP", "prominence": 76,
+      "aliases": ["Banaras", "Benares", "Kashi"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-UP"] },
+      "geometry": { "point": [83.0107, 25.3176], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "prayagraj", "canonical_name": "Prayagraj", "entity_type": "city", "summary": "A city in Uttar Pradesh at the Triveni Sangam, the confluence of the Ganga and the Yamuna.", "country_code": "IN", "state_code": "IN-UP", "prominence": 74,
+      "aliases": ["Allahabad", "Prayag"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-UP"] },
+      "facts": [ { "key": "notable", "label": "Notable for", "text": "The Triveni Sangam, the confluence of the Ganga and the Yamuna", "source": "ncert-geography" } ],
+      "geometry": { "point": [81.8463, 25.4358], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "kanyakumari", "canonical_name": "Kanyakumari", "entity_type": "city", "summary": "A town at the southern tip of mainland India where the Arabian Sea, the Bay of Bengal and the Indian Ocean meet.", "country_code": "IN", "state_code": "IN-TN", "prominence": 74,
+      "aliases": ["Cape Comorin", "Kanniyakumari"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-TN"] },
+      "facts": [ { "key": "significance", "label": "Significance", "text": "Southernmost point of mainland India", "source": "survey-of-india" } ],
+      "geometry": { "point": [77.5385, 8.0883], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "leh", "canonical_name": "Leh", "entity_type": "city", "summary": "The principal town of Ladakh, in the Indus valley at about 3,500 m elevation.", "country_code": "IN", "state_code": "IN-LA", "prominence": 66,
+      "aliases": ["Leh Town"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-LA"] },
+      "geometry": { "point": [77.5771, 34.1526], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "jaisalmer", "canonical_name": "Jaisalmer", "entity_type": "city", "summary": "A fortified desert city in western Rajasthan, the gateway to the Thar Desert and Desert National Park.", "country_code": "IN", "state_code": "IN-RJ", "prominence": 64,
+      "aliases": ["Golden City"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-RJ"] },
+      "geometry": { "point": [70.9083, 26.9157], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "mawsynram", "canonical_name": "Mawsynram", "entity_type": "settlement", "summary": "A village on the Meghalaya plateau that records among the highest average annual rainfall on Earth.", "country_code": "IN", "state_code": "IN-ML", "prominence": 62,
+      "aliases": ["Mawsynram Village"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-ML"] },
+      "facts": [ { "key": "rainfall_mm", "label": "Average annual rainfall", "numeric": 11872, "unit": "mm", "source": "ncert-geography" }, { "key": "superlative", "label": "Superlative", "text": "Among the wettest inhabited places on Earth", "source": "ncert-geography" } ],
+      "geometry": { "point": [91.5822, 25.2986], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "cherrapunji", "canonical_name": "Cherrapunji", "entity_type": "settlement", "summary": "A town on the Meghalaya plateau long famous for extreme monsoon rainfall, close to Mawsynram.", "country_code": "IN", "state_code": "IN-ML", "prominence": 64,
+      "aliases": ["Sohra", "Cherrapunjee"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-ML"] },
+      "geometry": { "point": [91.7362, 25.3000], "approximate": false, "source": "survey-of-india" } }
+  ]
+}

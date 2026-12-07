@@ -1,0 +1,24 @@
+# Normalise line endings so the repo is identical on Windows, macOS, Linux
+# and inside Docker builds. Without this, files authored on Windows commit
+# with CRLF and show up as wholly-changed to everyone else.
+* text=auto eol=lf
+
+# Shell scripts and Dockerfiles MUST be LF or they fail inside containers.
+*.sh   text eol=lf
+Dockerfile text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Binary assets: never touch.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.woff binary
+*.woff2 binary
+*.pdf  binary
+
+# Lockfiles are generated — collapse them in diffs and PR reviews.
+package-lock.json linguist-generated=true -diff
+uv.lock           linguist-generated=true -diff

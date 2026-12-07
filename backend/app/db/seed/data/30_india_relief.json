@@ -1,0 +1,300 @@
+{
+  "note": "Indian relief features. Peak and pass coordinates are real. Range, plateau, desert, plain and valley outlines are LOW-VERTEX SCHEMATIC bands/polygons that capture orientation and approximate extent only.",
+
+  "entities": [
+    { "slug": "himalayas", "canonical_name": "Himalayas", "entity_type": "mountain_range", "summary": "The world's highest mountain system, forming a 2,400 km arc along India's northern border and separating the Indian subcontinent from the Tibetan Plateau.", "country_code": "IN", "prominence": 99,
+      "aliases": ["Himalaya", "Himalayan Range", "The Himalayas", "Himalayan Mountains"], "sources": ["survey-of-india", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-JK", "IN-LA", "IN-HP", "IN-UT", "IN-SK", "IN-AR", "IN-WB"] },
+      "facts": [
+        { "key": "length_km", "label": "Length of the arc", "numeric": 2400, "unit": "km", "source": "ncert-geography" },
+        { "key": "highest_point", "label": "Highest point", "text": "Mount Everest (8,849 m)", "source": "survey-of-india" },
+        { "key": "divisions", "label": "Longitudinal divisions", "text": "Himadri (Greater Himalaya), Himachal (Lesser Himalaya) and Shivalik (Outer Himalaya)", "source": "ncert-geography" }
+      ],
+      "geometry": { "polygon": [[[73.00,35.50],[76.00,35.00],[79.00,33.00],[82.00,31.00],[85.00,29.50],[88.00,28.80],[92.00,29.00],[95.50,29.30],[95.00,28.20],[92.00,27.00],[88.50,26.80],[85.00,27.40],[82.00,28.80],[79.00,30.00],[76.00,31.50],[73.30,34.00],[73.00,35.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "western-ghats", "canonical_name": "Western Ghats", "entity_type": "mountain_range", "summary": "A 1,600 km escarpment running parallel to India's western coast, a UNESCO World Heritage site and one of the world's eight 'hottest hotspots' of biological diversity.", "country_code": "IN", "prominence": 95,
+      "aliases": ["Sahyadri", "Sahyadri Range", "Western Ghat", "W Ghats"], "sources": ["survey-of-india", "ncert-geography", "unesco-mab"],
+      "admin_regions": { "located_in": ["IN-GJ", "IN-MH", "IN-GA", "IN-KA", "IN-KL", "IN-TN"] },
+      "facts": [
+        { "key": "length_km", "label": "Length", "numeric": 1600, "unit": "km", "source": "ncert-geography" },
+        { "key": "highest_point", "label": "Highest point", "text": "Anamudi (2,695 m) in Kerala", "source": "survey-of-india" },
+        { "key": "significance", "label": "Significance", "text": "UNESCO World Heritage site and a global biodiversity hotspot; intercepts the south-west monsoon", "source": "unesco-mab" },
+        { "key": "major_gap", "label": "Major gap", "text": "The Palghat Gap, separating the Nilgiris from the Anaimalai hills", "source": "ncert-geography" }
+      ],
+      "geometry": { "polygon": [[[73.90,20.90],[74.60,18.60],[75.20,16.20],[75.90,13.80],[76.90,11.20],[77.60,8.40],[77.20,8.10],[76.20,10.90],[75.00,13.70],[74.20,15.90],[73.50,18.40],[73.20,20.80],[73.90,20.90]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "eastern-ghats", "canonical_name": "Eastern Ghats", "entity_type": "mountain_range", "summary": "A discontinuous range of hills along India's eastern coast, dissected by the Mahanadi, Godavari, Krishna and Kaveri rivers.", "country_code": "IN", "prominence": 80,
+      "aliases": ["Eastern Ghat", "Purva Ghat", "E Ghats"], "sources": ["survey-of-india", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-OR", "IN-AP", "IN-TG", "IN-TN", "IN-KA"] },
+      "facts": [
+        { "key": "highest_point", "label": "Highest point", "text": "Arma Konda (1,680 m) in Andhra Pradesh", "source": "survey-of-india" },
+        { "key": "character", "label": "Character", "text": "Discontinuous and irregular, broken by the major east-flowing peninsular rivers", "source": "ncert-geography" }
+      ],
+      "geometry": { "polygon": [[[84.80,21.60],[85.40,20.80],[84.20,19.00],[82.80,17.80],[80.60,15.60],[79.20,13.80],[78.20,12.00],[77.60,11.40],[77.20,11.60],[78.00,12.60],[79.00,14.20],[80.00,15.80],[82.00,18.00],[83.40,19.40],[84.20,21.20],[84.80,21.60]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "aravalli-range", "canonical_name": "Aravalli Range", "entity_type": "mountain_range", "summary": "One of the oldest fold mountain systems in the world, running north-east across Rajasthan from Gujarat towards Delhi.", "country_code": "IN", "prominence": 82,
+      "aliases": ["Aravalli", "Aravallis", "Aravali Range", "Aravali"], "sources": ["survey-of-india", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-GJ", "IN-RJ", "IN-HR", "IN-DL"] },
+      "facts": [
+        { "key": "highest_point", "label": "Highest point", "text": "Guru Shikhar (1,722 m) on Mount Abu", "source": "survey-of-india" },
+        { "key": "age", "label": "Geological age", "text": "Among the oldest fold mountains in the world, of Precambrian origin", "source": "ncert-geography" },
+        { "key": "orientation", "label": "Orientation", "text": "South-west to north-east, from Gujarat through Rajasthan to the Delhi ridge", "source": "ncert-geography" }
+      ],
+      "geometry": { "polygon": [[[72.60,23.00],[73.20,23.20],[74.60,25.20],[76.00,26.60],[77.30,28.70],[77.50,28.60],[76.40,26.40],[75.00,24.90],[73.60,23.00],[72.90,22.80],[72.60,23.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "vindhya-range", "canonical_name": "Vindhya Range", "entity_type": "mountain_range", "summary": "A broken east-west range in central India, traditionally regarded as the divide between northern India and the Deccan.", "country_code": "IN", "prominence": 76,
+      "aliases": ["Vindhyas", "Vindhyan Range", "Vindhya", "Vindhyachal"], "sources": ["survey-of-india", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-GJ", "IN-MP", "IN-UP", "IN-CT"] },
+      "facts": [ { "key": "significance", "label": "Significance", "text": "Traditional divide between North India and the Deccan; forms the northern wall of the Narmada rift valley", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[73.20,24.00],[75.00,24.40],[78.00,24.30],[80.50,24.50],[82.50,24.30],[82.50,23.80],[80.30,23.90],[78.00,23.70],[75.00,23.70],[73.30,23.40],[73.20,24.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "satpura-range", "canonical_name": "Satpura Range", "entity_type": "mountain_range", "summary": "An east-west block range in central India forming the southern wall of the Narmada rift valley.", "country_code": "IN", "prominence": 72,
+      "aliases": ["Satpura", "Satpuras", "Satpura Hills"], "sources": ["survey-of-india", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-GJ", "IN-MH", "IN-MP", "IN-CT"] },
+      "facts": [ { "key": "highest_point", "label": "Highest point", "text": "Dhupgarh (1,350 m) near Pachmarhi", "source": "survey-of-india" }, { "key": "significance", "label": "Significance", "text": "Separates the Narmada and Tapti rift valleys", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[73.40,21.80],[75.50,22.10],[78.00,22.30],[80.50,22.50],[81.80,22.40],[81.80,21.90],[80.30,21.90],[78.00,21.60],[75.50,21.40],[73.50,21.20],[73.40,21.80]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "karakoram-range", "canonical_name": "Karakoram Range", "entity_type": "mountain_range", "summary": "A great Asian range north of the Himalaya containing K2 and some of the longest glaciers outside the polar regions.", "country_code": "IN", "prominence": 78,
+      "aliases": ["Karakoram", "Karakorum"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-LA"] },
+      "facts": [ { "key": "highest_point", "label": "Highest point", "text": "K2 (8,611 m), the world's second-highest mountain", "source": "survey-of-india" } ],
+      "geometry": { "polygon": [[[74.50,36.50],[76.50,36.20],[78.00,35.50],[77.80,35.00],[76.00,35.30],[74.30,35.90],[74.50,36.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "shivalik-hills", "canonical_name": "Shivalik Hills", "entity_type": "hill", "summary": "The outermost and youngest Himalayan foothills, built of unconsolidated river sediments and separated from the Lesser Himalaya by longitudinal valleys called Duns.", "country_code": "IN", "prominence": 64,
+      "aliases": ["Siwalik Hills", "Shivaliks", "Siwaliks", "Outer Himalaya"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-JK", "IN-HP", "IN-PB", "IN-HR", "IN-UT"] },
+      "facts": [ { "key": "character", "label": "Character", "text": "Youngest Himalayan division; the valleys between the Shivaliks and the Lesser Himalaya are known as Duns", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[73.50,33.00],[76.00,31.60],[79.00,30.20],[82.00,28.90],[85.00,27.60],[88.00,26.90],[88.10,26.60],[85.00,27.20],[82.00,28.50],[79.00,29.80],[76.00,31.20],[73.40,32.70],[73.50,33.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "purvanchal-hills", "canonical_name": "Purvanchal Hills", "entity_type": "hill", "summary": "The eastern extension of the Himalaya, running south through north-east India along the Myanmar border as the Patkai, Naga, Manipur and Mizo hills.", "country_code": "IN", "prominence": 56,
+      "aliases": ["Purvanchal", "Eastern Hills", "Patkai Range", "Purvanchal Range"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-AR", "IN-NL", "IN-MN", "IN-MZ"] },
+      "geometry": { "polygon": [[[92.00,27.50],[94.50,27.20],[96.50,27.40],[96.30,26.80],[94.30,25.50],[93.30,24.00],[92.60,22.20],[92.20,22.30],[92.80,24.20],[93.50,25.80],[91.90,27.00],[92.00,27.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "nilgiri-hills", "canonical_name": "Nilgiri Hills", "entity_type": "hill", "summary": "A high plateau-like massif at the junction of the Western and Eastern Ghats, rising abruptly above the Palghat Gap.", "country_code": "IN", "state_code": "IN-TN", "prominence": 70,
+      "aliases": ["Nilgiris", "Blue Mountains", "Nilgiri"], "sources": ["survey-of-india", "unesco-mab"],
+      "admin_regions": { "located_in": ["IN-TN", "IN-KL", "IN-KA"] },
+      "facts": [ { "key": "highest_point", "label": "Highest point", "text": "Doddabetta (2,637 m)", "source": "survey-of-india" }, { "key": "meaning", "label": "Name meaning", "text": "'Blue Mountains', after the kurinji flowers that bloom every twelve years", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[76.30,11.10],[76.30,11.50],[76.60,11.62],[77.00,11.50],[77.00,11.10],[76.60,10.92],[76.30,11.10]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "deccan-plateau", "canonical_name": "Deccan Plateau", "entity_type": "plateau", "summary": "A vast triangular upland covering most of peninsular India, bounded by the Western Ghats, the Eastern Ghats and the Satpura-Vindhya system.", "country_code": "IN", "prominence": 88,
+      "aliases": ["Deccan", "The Deccan", "Deccan Traps"], "sources": ["ncert-geography", "survey-of-india"],
+      "admin_regions": { "located_in": ["IN-MH", "IN-KA", "IN-TG", "IN-AP", "IN-TN", "IN-MP", "IN-CT"] },
+      "facts": [
+        { "key": "shape", "label": "Shape", "text": "Triangular, with its base in the north and apex towards Kanyakumari", "source": "ncert-geography" },
+        { "key": "geology", "label": "Geology", "text": "Largely basaltic Deccan Traps formed by Cretaceous-Palaeogene volcanic eruptions", "source": "ncert-geography" },
+        { "key": "slope", "label": "General slope", "text": "West to east, which is why most peninsular rivers flow east", "source": "ncert-geography" }
+      ],
+      "geometry": { "polygon": [[[73.50,19.00],[78.00,20.50],[83.00,19.00],[81.00,14.00],[78.00,11.50],[76.00,12.50],[74.00,15.50],[73.50,19.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "chota-nagpur-plateau", "canonical_name": "Chota Nagpur Plateau", "entity_type": "plateau", "summary": "A mineral-rich plateau in eastern India, often called the 'Ruhr of India', drained by the Damodar, Subarnarekha and Son rivers.", "country_code": "IN", "prominence": 66,
+      "aliases": ["Chotanagpur Plateau", "Chota Nagpur", "Chhota Nagpur Plateau"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-JH", "IN-CT", "IN-OR", "IN-WB", "IN-BR"] },
+      "facts": [ { "key": "significance", "label": "Significance", "text": "India's richest mineral belt - coal, iron ore, mica, bauxite and copper", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[83.30,24.50],[85.00,24.80],[86.80,24.40],[87.50,23.30],[86.50,22.00],[84.50,21.90],[83.30,22.80],[83.30,24.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "malwa-plateau", "canonical_name": "Malwa Plateau", "entity_type": "plateau", "summary": "A basalt plateau in western Madhya Pradesh, bounded by the Vindhyas in the south and the Aravallis in the north-west.", "country_code": "IN", "state_code": "IN-MP", "prominence": 58,
+      "aliases": ["Malwa"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-MP", "IN-RJ", "IN-GJ"] },
+      "geometry": { "polygon": [[[74.50,23.00],[76.50,24.20],[78.50,24.30],[79.00,23.30],[77.50,22.20],[75.50,22.20],[74.50,23.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "meghalaya-plateau", "canonical_name": "Meghalaya Plateau", "entity_type": "plateau", "summary": "A detached eastward extension of the peninsular plateau, comprising the Garo, Khasi and Jaintia hills, receiving the world's highest rainfall.", "country_code": "IN", "state_code": "IN-ML", "prominence": 58,
+      "aliases": ["Shillong Plateau", "Meghalaya Plateau", "Garo-Khasi-Jaintia Hills"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-ML"] },
+      "facts": [ { "key": "rainfall", "label": "Rainfall", "text": "Mawsynram and Cherrapunji here record among the highest annual rainfall on Earth", "source": "ncert-geography" }, { "key": "composition", "label": "Composition", "text": "Garo, Khasi and Jaintia hills", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[89.90,25.20],[90.80,26.00],[92.30,26.00],[92.70,25.50],[91.80,25.10],[90.50,25.10],[89.90,25.20]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "thar-desert", "canonical_name": "Thar Desert", "entity_type": "desert", "summary": "The Great Indian Desert, an arid region of sand dunes and scrub spanning western Rajasthan and extending into Pakistan.", "country_code": "IN", "prominence": 84,
+      "aliases": ["Great Indian Desert", "Thar", "Marusthali"], "sources": ["ncert-geography", "survey-of-india"],
+      "admin_regions": { "located_in": ["IN-RJ", "IN-GJ", "IN-HR", "IN-PB"] },
+      "facts": [
+        { "key": "area_sq_km", "label": "Area", "numeric": 200000, "unit": "km²", "source": "ncert-geography" },
+        { "key": "rainfall_mm", "label": "Annual rainfall", "numeric": 150, "unit": "mm", "source": "ncert-geography" },
+        { "key": "ephemeral_river", "label": "Main river", "text": "The Luni is the only large river, and it is seasonal", "source": "ncert-geography" }
+      ],
+      "geometry": { "polygon": [[[69.50,24.00],[70.00,27.50],[72.00,29.80],[74.50,29.50],[74.80,27.00],[73.50,24.50],[71.50,23.30],[69.80,23.50],[69.50,24.00]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "indo-gangetic-plain", "canonical_name": "Indo-Gangetic Plain", "entity_type": "plain", "summary": "A vast alluvial plain formed by the Indus, Ganga and Brahmaputra systems, among the most densely populated and intensively farmed regions on Earth.", "country_code": "IN", "prominence": 86,
+      "aliases": ["Northern Plains", "Indo Gangetic Plain", "Great Plains of India", "Ganga Plain"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-PB", "IN-HR", "IN-DL", "IN-UP", "IN-BR", "IN-WB", "IN-AS"] },
+      "facts": [
+        { "key": "formation", "label": "Formation", "text": "Alluvium deposited over millions of years by the Indus, Ganga and Brahmaputra systems", "source": "ncert-geography" },
+        { "key": "divisions", "label": "Relief divisions", "text": "Bhabar, Terai, Bhangar (older alluvium) and Khadar (newer alluvium)", "source": "ncert-geography" }
+      ],
+      "geometry": { "polygon": [[[73.00,32.50],[77.00,30.50],[82.00,28.00],[86.00,26.50],[89.50,25.50],[89.00,23.50],[85.00,24.50],[80.00,25.50],[76.00,28.00],[72.50,30.00],[73.00,32.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "mount-everest", "canonical_name": "Mount Everest", "entity_type": "peak", "summary": "The highest mountain on Earth above sea level, on the Nepal-Tibet border in the Greater Himalaya.", "prominence": 97,
+      "aliases": ["Everest", "Sagarmatha", "Chomolungma", "Qomolangma"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["NP", "CN"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 8849, "unit": "m", "source": "survey-of-india" }, { "key": "range", "label": "Range", "text": "Greater Himalaya (Mahalangur Himal)", "source": "survey-of-india" } ],
+      "geometry": { "point": [86.9250, 27.9881], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "kanchenjunga", "canonical_name": "Kanchenjunga", "entity_type": "peak", "summary": "The world's third-highest mountain and the highest peak entirely or partly within India, on the Sikkim-Nepal border.", "country_code": "IN", "state_code": "IN-SK", "prominence": 90,
+      "aliases": ["Kangchenjunga", "Khangchendzonga", "Kanchanjunga"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-SK", "NP"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 8586, "unit": "m", "source": "survey-of-india" }, { "key": "superlative", "label": "Superlative", "text": "Highest peak in India and third-highest in the world", "source": "survey-of-india" } ],
+      "geometry": { "point": [88.1475, 27.7025], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "k2", "canonical_name": "K2", "entity_type": "peak", "summary": "The world's second-highest mountain, in the Karakoram range, known as the 'Savage Mountain' for its difficulty.", "prominence": 84,
+      "aliases": ["Mount Godwin-Austen", "Chhogori", "K-2"], "sources": ["survey-of-india"],
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 8611, "unit": "m", "source": "survey-of-india" }, { "key": "range", "label": "Range", "text": "Karakoram", "source": "survey-of-india" } ],
+      "geometry": { "point": [76.5133, 35.8808], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "nanda-devi", "canonical_name": "Nanda Devi", "entity_type": "peak", "summary": "The highest mountain located entirely within India, in the Garhwal Himalaya of Uttarakhand.", "country_code": "IN", "state_code": "IN-UT", "prominence": 80,
+      "aliases": ["Nanda Devi Peak"], "sources": ["survey-of-india", "unesco-mab"],
+      "admin_regions": { "located_in": ["IN-UT"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 7816, "unit": "m", "source": "survey-of-india" }, { "key": "superlative", "label": "Superlative", "text": "Highest mountain lying entirely within India", "source": "survey-of-india" } ],
+      "geometry": { "point": [79.9708, 30.3744], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "anamudi", "canonical_name": "Anamudi", "entity_type": "peak", "summary": "The highest peak in South India and in the Western Ghats, in the Anaimalai hills of Kerala.", "country_code": "IN", "state_code": "IN-KL", "prominence": 76,
+      "aliases": ["Anai Mudi", "Anaimudi", "Anamudi Peak"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-KL"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 2695, "unit": "m", "source": "survey-of-india" }, { "key": "superlative", "label": "Superlative", "text": "Highest peak in India south of the Himalaya", "source": "survey-of-india" } ],
+      "geometry": { "point": [77.0667, 10.1667], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "doddabetta", "canonical_name": "Doddabetta", "entity_type": "peak", "summary": "The highest peak in the Nilgiri Hills, overlooking Ooty in Tamil Nadu.", "country_code": "IN", "state_code": "IN-TN", "prominence": 58,
+      "aliases": ["Dodabetta", "Doddabetta Peak"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-TN"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 2637, "unit": "m", "source": "survey-of-india" } ],
+      "geometry": { "point": [76.7350, 11.4000], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "guru-shikhar", "canonical_name": "Guru Shikhar", "entity_type": "peak", "summary": "The highest point of the Aravalli Range, on Mount Abu in Rajasthan.", "country_code": "IN", "state_code": "IN-RJ", "prominence": 56,
+      "aliases": ["Gurushikhar", "Mount Abu Peak"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-RJ"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 1722, "unit": "m", "source": "survey-of-india" }, { "key": "superlative", "label": "Superlative", "text": "Highest point of the Aravalli Range", "source": "survey-of-india" } ],
+      "geometry": { "point": [72.7792, 24.5925], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "arma-konda", "canonical_name": "Arma Konda", "entity_type": "peak", "summary": "The highest peak of the Eastern Ghats, in the Visakhapatnam district of Andhra Pradesh.", "country_code": "IN", "state_code": "IN-AP", "prominence": 48,
+      "aliases": ["Armakonda", "Jindhagada Peak", "Sitamma Konda"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-AP"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 1680, "unit": "m", "source": "survey-of-india" }, { "key": "superlative", "label": "Superlative", "text": "Highest peak of the Eastern Ghats", "source": "survey-of-india" } ],
+      "geometry": { "point": [82.6700, 18.2800], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "dhupgarh", "canonical_name": "Dhupgarh", "entity_type": "peak", "summary": "The highest point of the Satpura Range, near Pachmarhi in Madhya Pradesh.", "country_code": "IN", "state_code": "IN-MP", "prominence": 44,
+      "aliases": ["Dhoopgarh", "Dhupgarh Peak"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-MP"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 1350, "unit": "m", "source": "survey-of-india" }, { "key": "superlative", "label": "Superlative", "text": "Highest point of the Satpura Range", "source": "survey-of-india" } ],
+      "geometry": { "point": [78.3700, 22.4600], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "mullayanagiri", "canonical_name": "Mullayanagiri", "entity_type": "peak", "summary": "The highest peak in Karnataka, in the Baba Budangiri range of the Western Ghats.", "country_code": "IN", "state_code": "IN-KA", "prominence": 42,
+      "aliases": ["Mullayangiri"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-KA"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 1930, "unit": "m", "source": "survey-of-india" } ],
+      "geometry": { "point": [75.7200, 13.3900], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "nathu-la", "canonical_name": "Nathu La", "entity_type": "pass", "summary": "A Himalayan pass on the India-China border in Sikkim, one of the three open trading border posts between India and China.", "country_code": "IN", "state_code": "IN-SK", "prominence": 78,
+      "aliases": ["Nathula", "Nathu La Pass", "Nathula Pass"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-SK"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 4310, "unit": "m", "source": "survey-of-india" }, { "key": "connects", "label": "Connects", "text": "Sikkim with the Chumbi Valley in Tibet", "source": "survey-of-india" }, { "key": "significance", "label": "Significance", "text": "On the historic Silk Road; one of three open India-China trading posts", "source": "ncert-geography" } ],
+      "geometry": { "point": [88.8306, 27.3869], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "zoji-la", "canonical_name": "Zoji La", "entity_type": "pass", "summary": "A high pass on the Srinagar-Leh highway linking the Kashmir Valley with Ladakh, often snowbound in winter.", "country_code": "IN", "state_code": "IN-LA", "prominence": 70,
+      "aliases": ["Zojila", "Zoji La Pass", "Zojila Pass"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-JK", "IN-LA"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 3528, "unit": "m", "source": "survey-of-india" }, { "key": "connects", "label": "Connects", "text": "Kashmir Valley with Ladakh (Dras and Kargil)", "source": "survey-of-india" } ],
+      "geometry": { "point": [75.4700, 34.2800], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "khardung-la", "canonical_name": "Khardung La", "entity_type": "pass", "summary": "A high motorable pass in Ladakh, the gateway from Leh to the Shyok and Nubra valleys.", "country_code": "IN", "state_code": "IN-LA", "prominence": 72,
+      "aliases": ["Khardungla", "Khardung La Pass", "Khardungla Pass"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-LA"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 5359, "unit": "m", "source": "survey-of-india" }, { "key": "connects", "label": "Connects", "text": "Leh with the Nubra and Shyok valleys", "source": "survey-of-india" } ],
+      "geometry": { "point": [77.6050, 34.2786], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "rohtang-pass", "canonical_name": "Rohtang Pass", "entity_type": "pass", "summary": "A pass on the Pir Panjal range connecting the Kullu Valley with the Lahaul and Spiti valleys in Himachal Pradesh.", "country_code": "IN", "state_code": "IN-HP", "prominence": 68,
+      "aliases": ["Rohtang La", "Rohtang"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-HP"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 3978, "unit": "m", "source": "survey-of-india" }, { "key": "connects", "label": "Connects", "text": "Kullu Valley with the Lahaul and Spiti valleys", "source": "survey-of-india" } ],
+      "geometry": { "point": [77.2460, 32.3720], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "shipki-la", "canonical_name": "Shipki La", "entity_type": "pass", "summary": "A pass in Kinnaur, Himachal Pradesh, where the Sutlej river enters India from Tibet.", "country_code": "IN", "state_code": "IN-HP", "prominence": 58,
+      "aliases": ["Shipkila", "Shipki La Pass"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-HP"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 3930, "unit": "m", "source": "survey-of-india" }, { "key": "significance", "label": "Significance", "text": "The Sutlej enters India through this pass", "source": "ncert-geography" } ],
+      "geometry": { "point": [78.7500, 31.8200], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "bara-lacha-la", "canonical_name": "Bara-lacha La", "entity_type": "pass", "summary": "A high pass on the Leh-Manali highway in Himachal Pradesh, near the source of the Bhaga river.", "country_code": "IN", "state_code": "IN-HP", "prominence": 54,
+      "aliases": ["Baralacha La", "Baralacha Pass", "Bara Lacha"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-HP"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 4890, "unit": "m", "source": "survey-of-india" } ],
+      "geometry": { "point": [77.4140, 32.7580], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "sela-pass", "canonical_name": "Sela Pass", "entity_type": "pass", "summary": "A high-altitude pass in Arunachal Pradesh connecting Tawang with the rest of India.", "country_code": "IN", "state_code": "IN-AR", "prominence": 56,
+      "aliases": ["Se La", "Sela"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-AR"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 4170, "unit": "m", "source": "survey-of-india" }, { "key": "connects", "label": "Connects", "text": "Tawang district with West Kameng and the Assam plains", "source": "survey-of-india" } ],
+      "geometry": { "point": [92.1050, 27.5030], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "bomdi-la", "canonical_name": "Bomdi La", "entity_type": "pass", "summary": "A pass in the West Kameng district of Arunachal Pradesh on the route from Assam to Tawang.", "country_code": "IN", "state_code": "IN-AR", "prominence": 48,
+      "aliases": ["Bomdila", "Bomdila Pass"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-AR"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 2600, "unit": "m", "source": "survey-of-india" } ],
+      "geometry": { "point": [92.4000, 27.2600], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "lipulekh-pass", "canonical_name": "Lipulekh Pass", "entity_type": "pass", "summary": "A pass at the India-Nepal-China trijunction in Uttarakhand, used on the Kailash-Mansarovar pilgrimage route.", "country_code": "IN", "state_code": "IN-UT", "prominence": 52,
+      "aliases": ["Lipulekh", "Lipu Lekh"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-UT"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 5334, "unit": "m", "source": "survey-of-india" } ],
+      "geometry": { "point": [80.9900, 30.2300], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "banihal-pass", "canonical_name": "Banihal Pass", "entity_type": "pass", "summary": "A pass across the Pir Panjal range connecting Jammu with the Kashmir Valley, now bypassed by the Jawahar Tunnel.", "country_code": "IN", "state_code": "IN-JK", "prominence": 46,
+      "aliases": ["Banihal", "Jawahar Tunnel Pass"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-JK"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 2832, "unit": "m", "source": "survey-of-india" } ],
+      "geometry": { "point": [75.2400, 33.5000], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "palghat-gap", "canonical_name": "Palghat Gap", "entity_type": "pass", "summary": "A broad 30 km break in the Western Ghats between the Nilgiri and Anaimalai hills, the main corridor between Kerala and Tamil Nadu.", "country_code": "IN", "state_code": "IN-KL", "prominence": 64,
+      "aliases": ["Palakkad Gap", "Palghat"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-KL", "IN-TN"] },
+      "facts": [ { "key": "width_km", "label": "Width", "numeric": 30, "unit": "km", "source": "ncert-geography" }, { "key": "significance", "label": "Significance", "text": "Principal gap in the Western Ghats; carries road and rail between Kerala and Tamil Nadu and influences regional rainfall", "source": "ncert-geography" } ],
+      "geometry": { "point": [76.6500, 10.7700], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "chang-la", "canonical_name": "Chang La", "entity_type": "pass", "summary": "A high pass in Ladakh on the road from Leh to Pangong Tso.", "country_code": "IN", "state_code": "IN-LA", "prominence": 48,
+      "aliases": ["Changla", "Chang La Pass"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-LA"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 5360, "unit": "m", "source": "survey-of-india" }, { "key": "connects", "label": "Connects", "text": "Leh with the Changthang plateau and Pangong Tso", "source": "survey-of-india" } ],
+      "geometry": { "point": [77.9300, 34.0300], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "siachen-glacier", "canonical_name": "Siachen Glacier", "entity_type": "glacier", "summary": "A long glacier in the eastern Karakoram, one of the largest outside the polar regions and the source of the Nubra river.", "country_code": "IN", "state_code": "IN-LA", "prominence": 72,
+      "aliases": ["Siachen"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-LA"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 76, "unit": "km", "source": "survey-of-india" }, { "key": "feeds", "label": "Feeds", "text": "The Nubra river, a tributary of the Shyok", "source": "survey-of-india" } ],
+      "geometry": { "line": [[76.90,35.00],[77.00,35.15],[77.07,35.32],[77.08,35.45],[76.98,35.55]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "gangotri-glacier", "canonical_name": "Gangotri Glacier", "entity_type": "glacier", "summary": "A large Garhwal Himalayan glacier whose snout, Gaumukh, is the source of the Bhagirathi and therefore of the Ganga.", "country_code": "IN", "state_code": "IN-UT", "prominence": 70,
+      "aliases": ["Gangotri", "Gaumukh"], "sources": ["survey-of-india", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-UT"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 30, "unit": "km", "source": "survey-of-india" }, { "key": "significance", "label": "Significance", "text": "Its snout, Gaumukh, is the source of the Bhagirathi and thus of the Ganga", "source": "ncert-geography" } ],
+      "geometry": { "line": [[79.07,30.925],[79.13,30.88],[79.22,30.82],[79.30,30.78]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "zemu-glacier", "canonical_name": "Zemu Glacier", "entity_type": "glacier", "summary": "The largest glacier in the Eastern Himalaya, at the base of Kanchenjunga in Sikkim.", "country_code": "IN", "state_code": "IN-SK", "prominence": 48,
+      "aliases": ["Zemu"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-SK"] },
+      "geometry": { "line": [[88.18,27.75],[88.28,27.73],[88.38,27.71],[88.45,27.70]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "pindari-glacier", "canonical_name": "Pindari Glacier", "entity_type": "glacier", "summary": "A Kumaon Himalayan glacier that gives rise to the Pindar river, a tributary of the Alaknanda.", "country_code": "IN", "state_code": "IN-UT", "prominence": 44,
+      "aliases": ["Pindari"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-UT"] },
+      "geometry": { "point": [80.0200, 30.2800], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "kashmir-valley", "canonical_name": "Kashmir Valley", "entity_type": "valley", "summary": "A broad intermontane valley between the Pir Panjal and the Greater Himalaya, drained by the Jhelum.", "country_code": "IN", "state_code": "IN-JK", "prominence": 74,
+      "aliases": ["Vale of Kashmir", "Kashmir Vale"], "sources": ["ncert-geography"],
+      "admin_regions": { "located_in": ["IN-JK"] },
+      "facts": [ { "key": "formation", "label": "Formation", "text": "A former lake basin (Karewa deposits) between the Pir Panjal and the Greater Himalaya", "source": "ncert-geography" } ],
+      "geometry": { "polygon": [[[74.40,33.30],[74.30,34.00],[74.80,34.50],[75.60,34.30],[75.40,33.50],[74.80,33.20],[74.40,33.30]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "nubra-valley", "canonical_name": "Nubra Valley", "entity_type": "valley", "summary": "A high cold-desert valley in Ladakh north of Leh, reached over the Khardung La and known for its sand dunes and Bactrian camels.", "country_code": "IN", "state_code": "IN-LA", "prominence": 58,
+      "aliases": ["Nubra"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-LA"] },
+      "geometry": { "polygon": [[[77.20,34.50],[77.40,34.90],[77.90,35.00],[77.85,34.62],[77.45,34.42],[77.20,34.50]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "spiti-valley", "canonical_name": "Spiti Valley", "entity_type": "valley", "summary": "A high cold-desert valley in Himachal Pradesh, a Buddhist-cultural region between Kinnaur and Ladakh.", "country_code": "IN", "state_code": "IN-HP", "prominence": 56,
+      "aliases": ["Spiti"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-HP"] },
+      "geometry": { "polygon": [[[77.70,31.90],[78.00,32.40],[78.60,32.40],[78.50,31.90],[78.00,31.70],[77.70,31.90]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "dzukou-valley", "canonical_name": "Dzukou Valley", "entity_type": "valley", "summary": "A high valley on the Nagaland-Manipur border known for its seasonal lily blooms.", "country_code": "IN", "state_code": "IN-NL", "prominence": 36,
+      "aliases": ["Dzuko Valley", "Dzükou Valley"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-NL", "IN-MN"] },
+      "geometry": { "point": [94.0900, 25.5700], "approximate": false, "source": "survey-of-india" } }
+  ]
+}

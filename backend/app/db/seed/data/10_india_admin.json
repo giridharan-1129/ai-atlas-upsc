@@ -1,0 +1,180 @@
+{
+  "note": "Indian states and union territories. Deliberately stored as a representative point plus a REAL bounding box rather than an invented outline: the camera fits the true extent while nothing misleading is drawn. Replace with Survey of India boundaries before production.",
+
+  "entities": [
+    { "slug": "india", "canonical_name": "India", "entity_type": "country", "summary": "A South Asian country occupying most of the Indian subcontinent, bounded by the Himalayas in the north and the Indian Ocean in the south.", "country_code": "IN", "prominence": 100,
+      "aliases": ["Bharat", "Republic of India", "Hindustan"], "sources": ["natural-earth", "survey-of-india"],
+      "admin_regions": { "located_in": ["CONT-AS"] },
+      "geometry": { "point": [78.9629, 22.5937], "bbox": [68.11, 6.75, 97.40, 35.50], "approximate": false, "source": "natural-earth" },
+      "facts": [
+        { "key": "area_sq_km", "label": "Area", "numeric": 3287263, "unit": "km²", "source": "survey-of-india" },
+        { "key": "coastline_km", "label": "Coastline", "numeric": 7516, "unit": "km", "source": "survey-of-india" },
+        { "key": "states_count", "label": "States", "numeric": 28, "unit": "", "source": "survey-of-india" },
+        { "key": "union_territories_count", "label": "Union Territories", "numeric": 8, "unit": "", "source": "survey-of-india" }
+      ] },
+
+    { "slug": "madhya-pradesh", "canonical_name": "Madhya Pradesh", "entity_type": "state", "summary": "A large central Indian state known as the 'Tiger State', covering the Malwa Plateau, the Vindhya and Satpura ranges and the Narmada valley.", "country_code": "IN", "state_code": "IN-MP", "prominence": 70,
+      "aliases": ["MP"], "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [78.05, 23.55], "bbox": [74.03, 21.08, 82.80, 26.87], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Bhopal", "source": "survey-of-india" }, { "key": "area_sq_km", "label": "Area", "numeric": 308252, "unit": "km²", "source": "survey-of-india" } ] },
+
+    { "slug": "rajasthan", "canonical_name": "Rajasthan", "entity_type": "state", "summary": "India's largest state by area, dominated by the Thar Desert in the west and the Aravalli Range running south-west to north-east.", "country_code": "IN", "state_code": "IN-RJ", "prominence": 70,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [74.22, 26.60], "bbox": [69.48, 23.03, 78.27, 30.20], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Jaipur", "source": "survey-of-india" }, { "key": "area_sq_km", "label": "Area", "numeric": 342239, "unit": "km²", "source": "survey-of-india" } ] },
+
+    { "slug": "maharashtra", "canonical_name": "Maharashtra", "entity_type": "state", "summary": "A western state spanning the Konkan coast, the Western Ghats and the Deccan Plateau, drained by the Godavari and Krishna systems.", "country_code": "IN", "state_code": "IN-MH", "prominence": 72,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [76.00, 19.70], "bbox": [72.65, 15.60, 80.90, 22.03], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Mumbai", "source": "survey-of-india" }, { "key": "area_sq_km", "label": "Area", "numeric": 307713, "unit": "km²", "source": "survey-of-india" } ] },
+
+    { "slug": "kerala", "canonical_name": "Kerala", "entity_type": "state", "summary": "A narrow south-western coastal state between the Western Ghats and the Arabian Sea, known for its backwaters and high rainfall.", "country_code": "IN", "state_code": "IN-KL", "prominence": 66,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [76.30, 10.50], "bbox": [74.85, 8.18, 77.42, 12.79], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Thiruvananthapuram", "source": "survey-of-india" }, { "key": "area_sq_km", "label": "Area", "numeric": 38863, "unit": "km²", "source": "survey-of-india" } ] },
+
+    { "slug": "tamil-nadu", "canonical_name": "Tamil Nadu", "entity_type": "state", "summary": "The southernmost mainland state, on the Coromandel Coast, containing the Nilgiri and Palani hills and the Kaveri delta.", "country_code": "IN", "state_code": "IN-TN", "prominence": 68,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [78.30, 11.10], "bbox": [76.23, 8.07, 80.35, 13.56], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Chennai", "source": "survey-of-india" }, { "key": "area_sq_km", "label": "Area", "numeric": 130058, "unit": "km²", "source": "survey-of-india" } ] },
+
+    { "slug": "karnataka", "canonical_name": "Karnataka", "entity_type": "state", "summary": "A southern state spanning the Karnataka coast, the Western Ghats and the northern Deccan Plateau.", "country_code": "IN", "state_code": "IN-KA", "prominence": 66,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [76.00, 15.30], "bbox": [74.05, 11.59, 78.59, 18.46], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Bengaluru", "source": "survey-of-india" }, { "key": "area_sq_km", "label": "Area", "numeric": 191791, "unit": "km²", "source": "survey-of-india" } ] },
+
+    { "slug": "andhra-pradesh", "canonical_name": "Andhra Pradesh", "entity_type": "state", "summary": "A south-eastern coastal state on the Bay of Bengal, containing the deltas of the Godavari and Krishna rivers.", "country_code": "IN", "state_code": "IN-AP", "prominence": 62,
+      "aliases": ["AP"], "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [80.00, 15.90], "bbox": [76.75, 12.62, 84.80, 19.92], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Amaravati", "source": "survey-of-india" } ] },
+
+    { "slug": "telangana", "canonical_name": "Telangana", "entity_type": "state", "summary": "A landlocked Deccan Plateau state formed in 2014, drained by the Godavari and Krishna rivers.", "country_code": "IN", "state_code": "IN-TG", "prominence": 58,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [79.00, 17.90], "bbox": [77.27, 15.83, 81.33, 19.92], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Hyderabad", "source": "survey-of-india" } ] },
+
+    { "slug": "gujarat", "canonical_name": "Gujarat", "entity_type": "state", "summary": "A western state with India's longest coastline, containing the Rann of Kutch, the Kathiawar peninsula and the Gulf of Khambhat.", "country_code": "IN", "state_code": "IN-GJ", "prominence": 66,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [71.60, 22.30], "bbox": [68.11, 20.06, 74.48, 24.71], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Gandhinagar", "source": "survey-of-india" } ] },
+
+    { "slug": "uttar-pradesh", "canonical_name": "Uttar Pradesh", "entity_type": "state", "summary": "India's most populous state, lying almost entirely within the Upper and Middle Ganga plain.", "country_code": "IN", "state_code": "IN-UP", "prominence": 70,
+      "aliases": ["UP"], "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [80.90, 26.80], "bbox": [77.08, 23.87, 84.63, 30.41], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Lucknow", "source": "survey-of-india" } ] },
+
+    { "slug": "uttarakhand", "canonical_name": "Uttarakhand", "entity_type": "state", "summary": "A northern Himalayan state containing the sources of the Ganga and Yamuna and several high peaks including Nanda Devi.", "country_code": "IN", "state_code": "IN-UT", "prominence": 60,
+      "aliases": ["Uttaranchal"], "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [79.30, 30.10], "bbox": [77.57, 28.72, 81.04, 31.46], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Dehradun", "source": "survey-of-india" } ] },
+
+    { "slug": "bihar", "canonical_name": "Bihar", "entity_type": "state", "summary": "An eastern state in the Middle Ganga plain, crossed by the Ganga and its northern tributaries including the Kosi and Gandak.", "country_code": "IN", "state_code": "IN-BR", "prominence": 60,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [85.80, 25.90], "bbox": [83.32, 24.29, 88.30, 27.52], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Patna", "source": "survey-of-india" } ] },
+
+    { "slug": "jharkhand", "canonical_name": "Jharkhand", "entity_type": "state", "summary": "A mineral-rich eastern state occupying most of the Chota Nagpur Plateau.", "country_code": "IN", "state_code": "IN-JH", "prominence": 54,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [85.30, 23.60], "bbox": [83.32, 21.95, 87.95, 25.35], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Ranchi", "source": "survey-of-india" } ] },
+
+    { "slug": "west-bengal", "canonical_name": "West Bengal", "entity_type": "state", "summary": "An eastern state stretching from the Darjeeling Himalaya to the Sundarbans delta on the Bay of Bengal.", "country_code": "IN", "state_code": "IN-WB", "prominence": 64,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [87.80, 24.00], "bbox": [85.82, 21.52, 89.89, 27.22], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Kolkata", "source": "survey-of-india" } ] },
+
+    { "slug": "odisha", "canonical_name": "Odisha", "entity_type": "state", "summary": "An eastern coastal state on the Bay of Bengal, containing Chilika Lake and the Mahanadi delta.", "country_code": "IN", "state_code": "IN-OR", "prominence": 58,
+      "aliases": ["Orissa"], "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [84.50, 20.30], "bbox": [81.37, 17.78, 87.53, 22.57], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Bhubaneswar", "source": "survey-of-india" } ] },
+
+    { "slug": "chhattisgarh", "canonical_name": "Chhattisgarh", "entity_type": "state", "summary": "A central Indian state of forests and plateaus, forming the upper catchment of the Mahanadi.", "country_code": "IN", "state_code": "IN-CT", "prominence": 54,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [82.00, 21.30], "bbox": [80.24, 17.78, 84.40, 24.11], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Raipur", "source": "survey-of-india" } ] },
+
+    { "slug": "assam", "canonical_name": "Assam", "entity_type": "state", "summary": "A north-eastern state centred on the Brahmaputra valley, between the Himalaya and the Meghalaya plateau.", "country_code": "IN", "state_code": "IN-AS", "prominence": 58,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [92.90, 26.20], "bbox": [89.70, 24.13, 96.02, 28.03], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Dispur", "source": "survey-of-india" } ] },
+
+    { "slug": "arunachal-pradesh", "canonical_name": "Arunachal Pradesh", "entity_type": "state", "summary": "India's north-easternmost state, almost entirely mountainous, where the Brahmaputra enters India as the Siang.", "country_code": "IN", "state_code": "IN-AR", "prominence": 52,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [94.70, 28.00], "bbox": [91.56, 26.63, 97.40, 29.47], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Itanagar", "source": "survey-of-india" } ] },
+
+    { "slug": "sikkim", "canonical_name": "Sikkim", "entity_type": "state", "summary": "India's smallest Himalayan state, containing Kanchenjunga and the Nathu La pass into Tibet.", "country_code": "IN", "state_code": "IN-SK", "prominence": 52,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [88.47, 27.57], "bbox": [87.99, 27.08, 88.92, 28.13], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Gangtok", "source": "survey-of-india" } ] },
+
+    { "slug": "meghalaya", "canonical_name": "Meghalaya", "entity_type": "state", "summary": "A north-eastern plateau state receiving some of the highest rainfall on Earth at Mawsynram and Cherrapunji.", "country_code": "IN", "state_code": "IN-ML", "prominence": 50,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [91.30, 25.55], "bbox": [89.82, 25.02, 92.80, 26.12], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Shillong", "source": "survey-of-india" } ] },
+
+    { "slug": "manipur", "canonical_name": "Manipur", "entity_type": "state", "summary": "A north-eastern state whose central valley holds Loktak Lake, the largest freshwater lake in north-east India.", "country_code": "IN", "state_code": "IN-MN", "prominence": 46,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [93.90, 24.70], "bbox": [92.97, 23.83, 94.78, 25.68], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Imphal", "source": "survey-of-india" } ] },
+
+    { "slug": "nagaland", "canonical_name": "Nagaland", "entity_type": "state", "summary": "A hilly north-eastern state on the Myanmar border, part of the Purvanchal ranges.", "country_code": "IN", "state_code": "IN-NL", "prominence": 44,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [94.30, 26.10], "bbox": [93.33, 25.20, 95.25, 27.04], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Kohima", "source": "survey-of-india" } ] },
+
+    { "slug": "mizoram", "canonical_name": "Mizoram", "entity_type": "state", "summary": "A north-eastern state of parallel north-south hill ranges in the Purvanchal system.", "country_code": "IN", "state_code": "IN-MZ", "prominence": 44,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [92.90, 23.30], "bbox": [92.15, 21.95, 93.46, 24.53], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Aizawl", "source": "survey-of-india" } ] },
+
+    { "slug": "tripura", "canonical_name": "Tripura", "entity_type": "state", "summary": "A small north-eastern state almost surrounded by Bangladesh.", "country_code": "IN", "state_code": "IN-TR", "prominence": 42,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [91.70, 23.80], "bbox": [91.01, 22.93, 92.34, 24.54], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Agartala", "source": "survey-of-india" } ] },
+
+    { "slug": "punjab", "canonical_name": "Punjab", "entity_type": "state", "summary": "A north-western plains state watered by the Sutlej, Beas and Ravi rivers.", "country_code": "IN", "state_code": "IN-PB", "prominence": 58,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [75.34, 31.00], "bbox": [73.87, 29.54, 76.93, 32.53], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Chandigarh", "source": "survey-of-india" } ] },
+
+    { "slug": "haryana", "canonical_name": "Haryana", "entity_type": "state", "summary": "A northern plains state surrounding Delhi on three sides, at the Indus-Ganga watershed.", "country_code": "IN", "state_code": "IN-HR", "prominence": 54,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [76.10, 29.20], "bbox": [74.46, 27.65, 77.61, 30.94], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Chandigarh", "source": "survey-of-india" } ] },
+
+    { "slug": "himachal-pradesh", "canonical_name": "Himachal Pradesh", "entity_type": "state", "summary": "A western Himalayan state of deep valleys and high passes including Rohtang and Shipki La.", "country_code": "IN", "state_code": "IN-HP", "prominence": 56,
+      "aliases": ["HP"], "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [77.20, 31.80], "bbox": [75.58, 30.38, 79.02, 33.22], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Shimla", "source": "survey-of-india" } ] },
+
+    { "slug": "goa", "canonical_name": "Goa", "entity_type": "state", "summary": "India's smallest state by area, on the Konkan coast below the Western Ghats.", "country_code": "IN", "state_code": "IN-GA", "prominence": 50,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [74.08, 15.35], "bbox": [73.68, 14.90, 74.34, 15.80], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Panaji", "source": "survey-of-india" } ] },
+
+    { "slug": "delhi", "canonical_name": "Delhi", "entity_type": "union_territory", "summary": "The National Capital Territory, on the Yamuna river at the northern edge of the Aravalli ridge.", "country_code": "IN", "state_code": "IN-DL", "prominence": 76,
+      "aliases": ["NCT of Delhi", "New Delhi", "National Capital Territory of Delhi"], "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [77.10, 28.65], "bbox": [76.84, 28.40, 77.35, 28.88], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "jammu-and-kashmir", "canonical_name": "Jammu and Kashmir", "entity_type": "union_territory", "summary": "A northern union territory containing the Kashmir Valley between the Pir Panjal and the Greater Himalaya.", "country_code": "IN", "state_code": "IN-JK", "prominence": 60,
+      "aliases": ["J&K", "Jammu Kashmir"], "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [75.50, 33.60], "bbox": [73.26, 32.27, 79.50, 37.10], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Srinagar (summer) / Jammu (winter)", "source": "survey-of-india" } ] },
+
+    { "slug": "ladakh", "canonical_name": "Ladakh", "entity_type": "union_territory", "summary": "A high cold-desert union territory between the Karakoram and the Greater Himalaya, containing Pangong Tso and the Siachen Glacier.", "country_code": "IN", "state_code": "IN-LA", "prominence": 58,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [77.60, 34.20], "bbox": [75.84, 32.30, 80.30, 36.00], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Leh", "source": "survey-of-india" } ] },
+
+    { "slug": "andaman-and-nicobar-islands", "canonical_name": "Andaman and Nicobar Islands", "entity_type": "union_territory", "summary": "An island union territory in the Bay of Bengal, separated from the Nicobar group by the Ten Degree Channel.", "country_code": "IN", "state_code": "IN-AN", "prominence": 54,
+      "aliases": ["Andaman and Nicobar", "A&N Islands"], "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [92.90, 11.70], "bbox": [92.20, 6.74, 94.30, 13.68], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Port Blair", "source": "survey-of-india" } ] },
+
+    { "slug": "lakshadweep", "canonical_name": "Lakshadweep", "entity_type": "union_territory", "summary": "A coral atoll archipelago in the Arabian Sea, India's smallest union territory by land area.", "country_code": "IN", "state_code": "IN-LD", "prominence": 48,
+      "sources": ["survey-of-india"], "admin_regions": { "located_in": ["IN"] },
+      "geometry": { "point": [72.90, 10.60], "bbox": [71.70, 8.00, 74.00, 12.40], "approximate": false, "source": "survey-of-india" },
+      "facts": [ { "key": "capital", "label": "Capital", "text": "Kavaratti", "source": "survey-of-india" } ] }
+  ]
+}

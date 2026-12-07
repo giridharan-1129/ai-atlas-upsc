@@ -1,0 +1,47 @@
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    container_name: geo_atlas_db
+    environment:
+      POSTGRES_USER: geo_atlas
+      POSTGRES_PASSWORD: geo_atlas_dev_password
+      POSTGRES_DB: geo_atlas
+      # Deterministic collation so ORDER BY on names is stable across machines.
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
+    ports:
+      - "5432:5432"
+    volumes:
+      - geo_atlas_pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U geo_atlas -d geo_atlas"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  # Separate database used only by the integration test-suite, so running tests
+  # never destroys the seeded development data.
+  db_test:
+    image: postgis/postgis:17-3.5
+    container_name: geo_atlas_db_test
+    environment:
+      POSTGRES_USER: geo_atlas
+      POSTGRES_PASSWORD: geo_atlas_dev_password
+      POSTGRES_DB: geo_atlas_test
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
+    ports:
+      - "5433:5432"
+    tmpfs:
+      - /var/lib/postgresql/data
+    volumes:
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U geo_atlas -d geo_atlas_test"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  geo_atlas_pgdata:

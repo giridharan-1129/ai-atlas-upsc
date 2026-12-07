@@ -1,0 +1,340 @@
+{
+  "note": "Indian hydrology. River courses are LOW-VERTEX SCHEMATIC polylines passing through real waypoints (source, major cities, confluence, mouth) - positionally indicative, not survey-accurate. Dam and waterfall points are real coordinates. All line/polygon geometry is stored with is_approximate=true.",
+
+  "entities": [
+    { "slug": "ganga-river", "canonical_name": "Ganga", "entity_type": "river", "summary": "India's longest river and the central artery of the northern plains, rising at the Gangotri Glacier and draining into the Bay of Bengal through the world's largest delta.", "country_code": "IN", "prominence": 98,
+      "aliases": ["Ganges", "Ganga River", "Ganges River", "Bhagirathi-Ganga"], "sources": ["india-wris", "ncert-geography"],
+      "admin_regions": { "flows_through": ["IN-UT", "IN-UP", "IN-BR", "IN-JH", "IN-WB"] },
+      "facts": [
+        { "key": "length_km", "label": "Length", "numeric": 2525, "unit": "km", "source": "india-wris" },
+        { "key": "source_name", "label": "Source", "text": "Gangotri Glacier (as the Bhagirathi), Uttarakhand", "source": "india-wris" },
+        { "key": "mouth", "label": "Mouth", "text": "Bay of Bengal, via the Ganga-Brahmaputra delta", "source": "india-wris" },
+        { "key": "basin_area_sq_km", "label": "Basin area in India", "numeric": 861452, "unit": "km²", "source": "india-wris" }
+      ],
+      "geometry": { "line": [[79.08,30.93],[78.60,30.15],[78.16,29.95],[78.78,29.38],[79.90,28.45],[80.35,26.46],[81.10,25.95],[81.85,25.43],[82.60,25.30],[83.00,25.32],[84.00,25.45],[85.14,25.60],[86.00,25.40],[86.95,25.25],[87.92,24.80],[88.30,24.30],[89.10,24.00],[89.80,23.70],[90.30,23.20],[90.55,22.50]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "yamuna-river", "canonical_name": "Yamuna", "entity_type": "river", "summary": "The longest tributary of the Ganga, rising at the Yamunotri Glacier and joining the Ganga at the Triveni Sangam in Prayagraj.", "country_code": "IN", "prominence": 88,
+      "aliases": ["Jamuna", "Yamuna River", "Jumna"], "sources": ["india-wris", "ncert-geography"],
+      "admin_regions": { "flows_through": ["IN-UT", "IN-HR", "IN-DL", "IN-UP"] },
+      "facts": [
+        { "key": "length_km", "label": "Length", "numeric": 1376, "unit": "km", "source": "india-wris" },
+        { "key": "source_name", "label": "Source", "text": "Yamunotri Glacier, Uttarakhand", "source": "india-wris" },
+        { "key": "confluence", "label": "Confluence", "text": "Joins the Ganga at Prayagraj (Triveni Sangam)", "source": "ncert-geography" }
+      ],
+      "geometry": { "line": [[78.45,31.01],[78.00,30.60],[77.60,30.44],[77.40,29.60],[77.23,28.65],[77.50,27.90],[77.68,27.49],[78.02,27.18],[78.60,26.90],[79.02,26.78],[79.90,26.30],[80.90,25.80],[81.85,25.43]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "godavari-river", "canonical_name": "Godavari", "entity_type": "river", "summary": "The longest river of peninsular India, rising at Trimbakeshwar in the Western Ghats and emptying into the Bay of Bengal through a large delta.", "country_code": "IN", "prominence": 92,
+      "aliases": ["Godavari River", "Dakshina Ganga", "Gautami", "Vriddh Ganga"], "sources": ["india-wris", "ncert-geography"],
+      "admin_regions": { "flows_through": ["IN-MH", "IN-TG", "IN-CT", "IN-AP", "IN-OR"] },
+      "facts": [
+        { "key": "length_km", "label": "Length", "numeric": 1465, "unit": "km", "source": "india-wris" },
+        { "key": "source_name", "label": "Source", "text": "Trimbakeshwar, Nashik district, Maharashtra", "source": "india-wris" },
+        { "key": "mouth", "label": "Mouth", "text": "Bay of Bengal", "source": "india-wris" },
+        { "key": "basin_area_sq_km", "label": "Basin area", "numeric": 312812, "unit": "km²", "source": "india-wris" },
+        { "key": "nickname", "label": "Also known as", "text": "Dakshina Ganga, the 'Ganga of the South'", "source": "ncert-geography" }
+      ],
+      "geometry": { "line": [[73.53,19.93],[73.79,20.00],[74.50,19.80],[75.38,19.48],[76.20,19.30],[77.32,19.15],[77.96,18.88],[78.80,18.95],[79.60,18.70],[80.30,18.10],[80.89,17.67],[81.30,17.35],[81.78,17.00],[82.00,16.80],[82.30,16.55]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "krishna-river", "canonical_name": "Krishna", "entity_type": "river", "summary": "The third-longest river in India, rising near Mahabaleshwar in the Western Ghats and flowing east across the Deccan to the Bay of Bengal.", "country_code": "IN", "prominence": 86,
+      "aliases": ["Krishna River", "Kistna"], "sources": ["india-wris", "ncert-geography"],
+      "admin_regions": { "flows_through": ["IN-MH", "IN-KA", "IN-TG", "IN-AP"] },
+      "facts": [
+        { "key": "length_km", "label": "Length", "numeric": 1400, "unit": "km", "source": "india-wris" },
+        { "key": "source_name", "label": "Source", "text": "Near Mahabaleshwar, Satara district, Maharashtra", "source": "india-wris" },
+        { "key": "basin_area_sq_km", "label": "Basin area", "numeric": 258948, "unit": "km²", "source": "india-wris" }
+      ],
+      "geometry": { "line": [[73.66,17.92],[74.00,17.40],[74.57,16.85],[75.20,16.60],[75.88,16.33],[76.60,16.25],[77.37,16.20],[78.20,16.35],[79.31,16.57],[80.00,16.60],[80.62,16.51],[81.00,16.15],[81.15,15.90]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "narmada-river", "canonical_name": "Narmada", "entity_type": "river", "summary": "The largest west-flowing river of peninsular India, running through a rift valley between the Vindhya and Satpura ranges into the Gulf of Khambhat.", "country_code": "IN", "prominence": 84,
+      "aliases": ["Narmada River", "Nerbudda", "Rewa"], "sources": ["india-wris", "ncert-geography"],
+      "admin_regions": { "flows_through": ["IN-MP", "IN-MH", "IN-GJ"] },
+      "facts": [
+        { "key": "length_km", "label": "Length", "numeric": 1312, "unit": "km", "source": "india-wris" },
+        { "key": "source_name", "label": "Source", "text": "Amarkantak Plateau, Madhya Pradesh", "source": "india-wris" },
+        { "key": "flow_direction", "label": "Flow direction", "text": "Westward, through a rift valley between the Vindhya and Satpura ranges", "source": "ncert-geography" }
+      ],
+      "geometry": { "line": [[81.75,22.67],[81.00,22.90],[80.30,23.10],[79.95,23.17],[79.00,22.95],[78.30,22.80],[77.72,22.75],[76.90,22.45],[76.35,22.20],[75.59,22.18],[74.80,21.95],[73.80,21.80],[72.99,21.70],[72.62,21.68]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "tapti-river", "canonical_name": "Tapti", "entity_type": "river", "summary": "A west-flowing peninsular river running through a rift valley south of the Satpura range into the Gulf of Khambhat at Surat.", "country_code": "IN", "prominence": 70,
+      "aliases": ["Tapi", "Tapi River", "Tapti River"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-MP", "IN-MH", "IN-GJ"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 724, "unit": "km", "source": "india-wris" }, { "key": "source_name", "label": "Source", "text": "Multai, Betul district, Madhya Pradesh", "source": "india-wris" } ],
+      "geometry": { "line": [[78.25,21.77],[77.50,21.60],[76.23,21.31],[75.78,21.04],[74.90,21.10],[74.00,21.15],[73.20,21.15],[72.83,21.17],[72.60,21.12]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "mahanadi-river", "canonical_name": "Mahanadi", "entity_type": "river", "summary": "A major east-flowing peninsular river draining Chhattisgarh and Odisha, impounded by the Hirakud Dam and forming a large delta on the Bay of Bengal.", "country_code": "IN", "prominence": 72,
+      "aliases": ["Mahanadi River"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-CT", "IN-OR"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 858, "unit": "km", "source": "india-wris" }, { "key": "source_name", "label": "Source", "text": "Sihawa hills, Dhamtari district, Chhattisgarh", "source": "india-wris" } ],
+      "geometry": { "line": [[81.02,20.52],[81.63,21.25],[82.50,21.60],[83.87,21.52],[84.60,21.30],[85.20,20.90],[85.88,20.46],[86.30,20.35],[86.70,20.28]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "kaveri-river", "canonical_name": "Kaveri", "entity_type": "river", "summary": "A sacred south Indian river rising at Talakaveri in the Western Ghats and forming a fertile delta in Tamil Nadu before reaching the Bay of Bengal.", "country_code": "IN", "prominence": 82,
+      "aliases": ["Cauvery", "Kaveri River", "Cauvery River", "Dakshina Ganga of the South", "Ponni"], "sources": ["india-wris", "ncert-geography"],
+      "admin_regions": { "flows_through": ["IN-KA", "IN-TN", "IN-KL", "IN-PY"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 805, "unit": "km", "source": "india-wris" }, { "key": "source_name", "label": "Source", "text": "Talakaveri, Kodagu district, Karnataka", "source": "india-wris" } ],
+      "geometry": { "line": [[75.50,12.38],[76.00,12.40],[76.57,12.42],[77.00,12.30],[77.77,12.12],[77.80,11.79],[78.20,11.30],[78.70,10.80],[79.10,10.85],[79.60,11.00],[79.85,11.14]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "brahmaputra-river", "canonical_name": "Brahmaputra", "entity_type": "river", "summary": "A major trans-Himalayan river rising in Tibet as the Yarlung Tsangpo, entering India through Arunachal Pradesh and braiding across the Assam valley.", "country_code": "IN", "prominence": 90,
+      "aliases": ["Brahmaputra River", "Yarlung Tsangpo", "Tsangpo", "Siang", "Dihang", "Jamuna"], "sources": ["india-wris", "ncert-geography"],
+      "admin_regions": { "flows_through": ["IN-AR", "IN-AS"] },
+      "facts": [
+        { "key": "length_km", "label": "Total length", "numeric": 2900, "unit": "km", "source": "india-wris" },
+        { "key": "source_name", "label": "Source", "text": "Angsi Glacier, near Lake Mansarovar, Tibet", "source": "ncert-geography" },
+        { "key": "india_names", "label": "Names in India", "text": "Siang or Dihang in Arunachal Pradesh, Brahmaputra in Assam, Jamuna in Bangladesh", "source": "ncert-geography" }
+      ],
+      "geometry": { "line": [[82.20,30.50],[84.50,29.80],[86.50,29.30],[88.00,29.30],[90.00,29.30],[92.00,29.30],[94.00,29.40],[95.00,29.60],[95.33,28.07],[94.80,27.60],[93.50,26.90],[92.50,26.60],[91.75,26.18],[90.80,26.10],[89.98,26.02],[89.75,25.20],[89.70,24.40],[89.80,23.80]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "indus-river", "canonical_name": "Indus", "entity_type": "river", "summary": "A major trans-Himalayan river rising near Lake Mansarovar, flowing north-west through Ladakh before turning south through Pakistan to the Arabian Sea.", "country_code": "IN", "prominence": 86,
+      "aliases": ["Indus River", "Sindhu", "Senge Khabab"], "sources": ["india-wris", "ncert-geography"],
+      "admin_regions": { "flows_through": ["IN-LA", "IN-JK"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 3180, "unit": "km", "source": "india-wris" }, { "key": "source_name", "label": "Source", "text": "Near Lake Mansarovar, Tibet", "source": "ncert-geography" } ],
+      "geometry": { "line": [[81.30,31.50],[80.20,32.30],[79.00,33.00],[77.58,34.16],[76.50,34.70],[75.63,35.30],[74.50,35.30],[73.00,34.60],[72.25,33.90],[71.50,32.50],[70.50,30.50],[69.50,28.80],[68.86,27.70],[68.50,26.50],[68.00,25.30],[67.40,24.10]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "sutlej-river", "canonical_name": "Sutlej", "entity_type": "river", "summary": "The longest of the five rivers of Punjab, rising at Rakshastal in Tibet and entering India through the Shipki La pass.", "country_code": "IN", "prominence": 68,
+      "aliases": ["Satluj", "Sutlej River", "Shatadru"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-HP", "IN-PB"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 1450, "unit": "km", "source": "india-wris" }, { "key": "source_name", "label": "Source", "text": "Rakshastal, Tibet", "source": "india-wris" } ],
+      "geometry": { "line": [[81.00,30.70],[79.80,31.20],[78.75,31.82],[77.60,31.60],[76.43,31.41],[76.53,30.97],[75.60,31.00],[74.60,30.92],[73.50,30.40],[72.50,29.90],[71.00,29.35]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "jhelum-river", "canonical_name": "Jhelum", "entity_type": "river", "summary": "The westernmost of the five Punjab rivers, rising at Verinag and flowing through the Kashmir Valley and Wular Lake.", "country_code": "IN", "prominence": 62,
+      "aliases": ["Jhelum River", "Vitasta"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-JK"] },
+      "facts": [ { "key": "source_name", "label": "Source", "text": "Verinag spring, Anantnag district, Jammu and Kashmir", "source": "india-wris" } ],
+      "geometry": { "line": [[75.25,33.53],[74.95,33.80],[74.80,34.08],[74.60,34.33],[74.00,34.40],[73.47,34.37],[73.00,33.60],[72.50,32.50],[71.80,31.15]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "chenab-river", "canonical_name": "Chenab", "entity_type": "river", "summary": "Formed by the confluence of the Chandra and Bhaga streams near Tandi in Himachal Pradesh, the largest of the Punjab rivers by volume.", "country_code": "IN", "prominence": 60,
+      "aliases": ["Chenab River", "Chandrabhaga", "Asikni"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-HP", "IN-JK"] },
+      "geometry": { "line": [[77.40,32.75],[76.80,32.90],[76.00,33.20],[75.77,33.31],[75.00,33.10],[74.74,32.90],[73.80,32.30],[72.80,31.60],[71.80,31.15],[71.20,30.20],[71.00,29.35]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "ravi-river", "canonical_name": "Ravi", "entity_type": "river", "summary": "A Punjab river rising in the Bara Bhangal area of Himachal Pradesh, known in Vedic texts as the Parushni.", "country_code": "IN", "prominence": 54,
+      "aliases": ["Ravi River", "Parushni", "Iravati"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-HP", "IN-PB"] },
+      "geometry": { "line": [[76.60,32.40],[75.90,32.40],[75.30,32.20],[74.60,31.90],[73.50,31.20],[72.30,30.60],[71.60,30.35]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "beas-river", "canonical_name": "Beas", "entity_type": "river", "summary": "A Punjab river rising at Beas Kund near the Rohtang Pass and joining the Sutlej at Harike.", "country_code": "IN", "prominence": 54,
+      "aliases": ["Beas River", "Vipasha"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-HP", "IN-PB"] },
+      "geometry": { "line": [[77.10,32.37],[76.60,32.00],[76.00,31.80],[75.50,31.60],[75.20,31.30],[75.05,31.15]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "chambal-river", "canonical_name": "Chambal", "entity_type": "tributary", "summary": "A major right-bank tributary of the Yamuna, rising in the Vindhyan range and famous for its ravines and gharial sanctuary.", "country_code": "IN", "prominence": 64,
+      "aliases": ["Chambal River", "Charmanvati"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-MP", "IN-RJ", "IN-UP"] },
+      "facts": [ { "key": "length_km", "label": "Length", "numeric": 960, "unit": "km", "source": "india-wris" }, { "key": "source_name", "label": "Source", "text": "Janapav hills, Mhow, Madhya Pradesh", "source": "india-wris" } ],
+      "geometry": { "line": [[75.60,22.47],[75.50,23.50],[75.84,25.18],[76.50,25.90],[77.30,26.40],[77.89,26.70],[78.60,26.60],[79.25,26.50]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "betwa-river", "canonical_name": "Betwa", "entity_type": "tributary", "summary": "A right-bank tributary of the Yamuna rising in the Vindhya range and flowing past Orchha.", "country_code": "IN", "prominence": 50,
+      "aliases": ["Betwa River", "Vetravati"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-MP", "IN-UP"] },
+      "geometry": { "line": [[77.40,23.00],[77.80,23.80],[78.30,24.60],[78.64,25.35],[79.40,25.70],[80.15,25.95]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "son-river", "canonical_name": "Son", "entity_type": "tributary", "summary": "A large right-bank tributary of the Ganga rising on the Amarkantak plateau close to the source of the Narmada.", "country_code": "IN", "prominence": 54,
+      "aliases": ["Sone", "Son River", "Sone River"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-MP", "IN-UP", "IN-JH", "IN-BR"] },
+      "geometry": { "line": [[81.75,22.67],[81.50,23.50],[81.30,24.53],[82.50,24.70],[83.50,24.80],[84.18,24.92],[84.70,25.30],[85.00,25.55]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "kosi-river", "canonical_name": "Kosi", "entity_type": "tributary", "summary": "A left-bank Himalayan tributary of the Ganga, known as the 'Sorrow of Bihar' for its frequent course changes and flooding.", "country_code": "IN", "prominence": 58,
+      "aliases": ["Koshi", "Kosi River", "Saptakoshi"], "sources": ["india-wris", "ncert-geography"],
+      "admin_regions": { "flows_through": ["IN-BR"] },
+      "facts": [ { "key": "nickname", "label": "Known as", "text": "The Sorrow of Bihar", "source": "ncert-geography" } ],
+      "geometry": { "line": [[86.50,27.80],[86.80,27.20],[86.90,26.85],[87.00,26.20],[87.10,25.80],[87.25,25.42]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "gandak-river", "canonical_name": "Gandak", "entity_type": "tributary", "summary": "A left-bank Himalayan tributary of the Ganga rising in Nepal and joining the Ganga near Hajipur.", "country_code": "IN", "prominence": 48,
+      "aliases": ["Gandak River", "Narayani", "Kali Gandaki"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-BR", "IN-UP"] },
+      "geometry": { "line": [[84.20,28.50],[84.10,27.80],[84.10,27.30],[84.50,26.70],[84.90,26.10],[85.20,25.63]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "ghaghara-river", "canonical_name": "Ghaghara", "entity_type": "tributary", "summary": "The largest tributary of the Ganga by volume, rising in Tibet and flowing through Nepal and Uttar Pradesh.", "country_code": "IN", "prominence": 52,
+      "aliases": ["Ghagra", "Karnali", "Ghaghara River", "Sarayu"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-UP", "IN-BR"] },
+      "geometry": { "line": [[81.20,29.50],[81.60,28.40],[82.00,27.50],[82.20,26.80],[83.20,26.30],[84.00,26.00],[84.70,25.75]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "tungabhadra-river", "canonical_name": "Tungabhadra", "entity_type": "tributary", "summary": "A major right-bank tributary of the Krishna formed by the union of the Tunga and Bhadra rivers, flowing past Hampi.", "country_code": "IN", "prominence": 56,
+      "aliases": ["Tungabhadra River", "Pampa"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-KA", "IN-TG", "IN-AP"] },
+      "geometry": { "line": [[75.65,14.25],[75.90,14.70],[76.20,15.10],[76.46,15.33],[77.00,15.60],[77.50,15.90],[77.95,16.10]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "bhima-river", "canonical_name": "Bhima", "entity_type": "tributary", "summary": "A major left-bank tributary of the Krishna, rising at Bhimashankar in the Western Ghats and flowing past Pandharpur.", "country_code": "IN", "prominence": 50,
+      "aliases": ["Bhima River", "Chandrabhaga"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-MH", "IN-KA"] },
+      "geometry": { "line": [[73.53,19.07],[74.20,18.60],[74.80,18.10],[75.33,17.68],[76.00,17.20],[76.50,16.80],[76.90,16.42]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "indravati-river", "canonical_name": "Indravati", "entity_type": "tributary", "summary": "A major left-bank tributary of the Godavari draining the Bastar plateau, with the Chitrakote Falls on its course.", "country_code": "IN", "prominence": 44,
+      "aliases": ["Indravati River"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-OR", "IN-CT", "IN-MH"] },
+      "geometry": { "line": [[82.80,19.60],[82.40,19.40],[82.03,19.08],[81.30,18.90],[80.70,18.80],[80.30,18.78]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "manjira-river", "canonical_name": "Manjira", "entity_type": "tributary", "summary": "A right-bank tributary of the Godavari rising in the Balaghat range and impounded by the Nizam Sagar reservoir.", "country_code": "IN", "prominence": 36,
+      "aliases": ["Manjra", "Manjira River"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-MH", "IN-KA", "IN-TG"] },
+      "geometry": { "line": [[75.80,18.50],[76.50,18.20],[77.20,18.00],[77.92,18.17],[77.95,18.50],[77.95,18.83]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "wainganga-river", "canonical_name": "Wainganga", "entity_type": "tributary", "summary": "A major tributary draining the Satpura slopes; it unites with the Wardha to form the Pranhita, the largest tributary of the Godavari.", "country_code": "IN", "prominence": 40,
+      "aliases": ["Wainganga River", "Waingangā"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-MP", "IN-MH"] },
+      "geometry": { "line": [[79.60,22.60],[79.60,22.00],[79.65,21.17],[79.80,20.50],[79.85,19.60]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "kabini-river", "canonical_name": "Kabini", "entity_type": "tributary", "summary": "A tributary of the Kaveri rising in the Wayanad hills of Kerala, impounded by the Kabini reservoir on the edge of Nagarhole.", "country_code": "IN", "prominence": 38,
+      "aliases": ["Kabini River", "Kapila"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-KL", "IN-KA"] },
+      "geometry": { "line": [[76.10,11.60],[76.20,11.80],[76.35,11.98],[76.60,12.10],[76.90,12.21]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "bhavani-river", "canonical_name": "Bhavani", "entity_type": "tributary", "summary": "A major tributary of the Kaveri rising in the Nilgiri hills and joining the main river at Bhavani town.", "country_code": "IN", "prominence": 34,
+      "aliases": ["Bhavani River"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-TN", "IN-KL"] },
+      "geometry": { "line": [[76.60,11.25],[76.85,11.35],[77.13,11.47],[77.40,11.46],[77.68,11.45]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "teesta-river", "canonical_name": "Teesta", "entity_type": "tributary", "summary": "A Himalayan tributary of the Brahmaputra draining Sikkim and northern West Bengal.", "country_code": "IN", "prominence": 46,
+      "aliases": ["Tista", "Teesta River"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-SK", "IN-WB"] },
+      "geometry": { "line": [[88.55,27.95],[88.50,27.50],[88.53,27.00],[88.43,26.72],[88.80,26.30],[89.30,26.00],[89.65,25.72]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "subansiri-river", "canonical_name": "Subansiri", "entity_type": "tributary", "summary": "The largest tributary of the Brahmaputra, rising in Tibet and entering Assam through Arunachal Pradesh.", "country_code": "IN", "prominence": 36,
+      "aliases": ["Subansiri River", "Gold River"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-AR", "IN-AS"] },
+      "geometry": { "line": [[93.00,28.80],[93.80,28.30],[94.20,27.80],[94.25,27.35]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "manas-river", "canonical_name": "Manas", "entity_type": "tributary", "summary": "A trans-boundary tributary of the Brahmaputra flowing from Bhutan through the Manas National Park.", "country_code": "IN", "prominence": 34,
+      "aliases": ["Manas River"], "sources": ["india-wris"],
+      "admin_regions": { "flows_through": ["IN-AS"] },
+      "geometry": { "line": [[90.90,27.20],[90.95,26.70],[90.98,26.20]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "ganga-basin", "canonical_name": "Ganga Basin", "entity_type": "river_basin", "summary": "India's largest river basin, covering roughly a quarter of the country's geographical area across the northern plains.", "country_code": "IN", "prominence": 60,
+      "aliases": ["Ganges Basin", "Ganga River Basin"], "sources": ["india-wris"],
+      "admin_regions": { "located_in": ["IN"] },
+      "facts": [ { "key": "basin_area_sq_km", "label": "Basin area in India", "numeric": 861452, "unit": "km²", "source": "india-wris" } ],
+      "geometry": { "point": [81.50, 26.00], "bbox": [73.50, 21.60, 89.90, 31.40], "approximate": true, "source": "india-wris" } },
+
+    { "slug": "godavari-basin", "canonical_name": "Godavari Basin", "entity_type": "river_basin", "summary": "The largest river basin of peninsular India, draining much of the Deccan Plateau.", "country_code": "IN", "prominence": 48,
+      "aliases": ["Godavari River Basin"], "sources": ["india-wris"],
+      "admin_regions": { "located_in": ["IN"] },
+      "facts": [ { "key": "basin_area_sq_km", "label": "Basin area", "numeric": 312812, "unit": "km²", "source": "india-wris" } ],
+      "geometry": { "point": [78.50, 19.20], "bbox": [73.20, 16.20, 83.00, 22.80], "approximate": true, "source": "india-wris" } },
+
+    { "slug": "chilika-lake", "canonical_name": "Chilika Lake", "entity_type": "lake", "summary": "Asia's largest brackish-water lagoon, on the Odisha coast, and India's first Ramsar site.", "country_code": "IN", "state_code": "IN-OR", "prominence": 74,
+      "aliases": ["Chilka Lake", "Chilika", "Chilika Lagoon"], "sources": ["ramsar-sis", "ncert-geography"],
+      "admin_regions": { "located_in": ["IN-OR"] },
+      "facts": [
+        { "key": "lake_type", "label": "Type", "text": "Brackish-water coastal lagoon", "source": "ramsar-sis" },
+        { "key": "ramsar_year", "label": "Designated Ramsar site", "numeric": 1981, "unit": "", "source": "ramsar-sis" },
+        { "key": "notable", "label": "Notable for", "text": "Irrawaddy dolphins and large congregations of migratory waterbirds", "source": "ramsar-sis" }
+      ],
+      "geometry": { "polygon": [[[85.10,19.72],[85.25,19.90],[85.50,19.92],[85.62,19.80],[85.50,19.66],[85.30,19.60],[85.12,19.62],[85.10,19.72]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "vembanad-lake", "canonical_name": "Vembanad Lake", "entity_type": "lake", "summary": "The longest lake in India and the largest in Kerala, the heart of the Kerala backwater system.", "country_code": "IN", "state_code": "IN-KL", "prominence": 64,
+      "aliases": ["Vembanad", "Vembanad Kayal", "Punnamada Lake"], "sources": ["ramsar-sis"],
+      "admin_regions": { "located_in": ["IN-KL"] },
+      "facts": [ { "key": "ramsar_year", "label": "Designated Ramsar site", "numeric": 2002, "unit": "", "source": "ramsar-sis" }, { "key": "superlative", "label": "Superlative", "text": "Longest lake in India", "source": "ramsar-sis" } ],
+      "geometry": { "polygon": [[[76.33,9.48],[76.30,9.70],[76.33,9.95],[76.40,10.15],[76.46,10.18],[76.44,9.95],[76.40,9.70],[76.40,9.48],[76.33,9.48]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "loktak-lake", "canonical_name": "Loktak Lake", "entity_type": "lake", "summary": "The largest freshwater lake in north-east India, famous for its floating phumdi islands and the Keibul Lamjao floating national park.", "country_code": "IN", "state_code": "IN-MN", "prominence": 62,
+      "aliases": ["Loktak"], "sources": ["ramsar-sis"],
+      "admin_regions": { "located_in": ["IN-MN"] },
+      "facts": [ { "key": "notable", "label": "Notable for", "text": "Floating phumdi vegetation mats and the endangered sangai deer", "source": "ramsar-sis" }, { "key": "ramsar_year", "label": "Designated Ramsar site", "numeric": 1990, "unit": "", "source": "ramsar-sis" } ],
+      "geometry": { "polygon": [[[93.76,24.47],[93.76,24.58],[93.88,24.58],[93.91,24.50],[93.84,24.45],[93.76,24.47]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "wular-lake", "canonical_name": "Wular Lake", "entity_type": "lake", "summary": "One of Asia's largest freshwater lakes, fed by the Jhelum in the Kashmir Valley.", "country_code": "IN", "state_code": "IN-JK", "prominence": 58,
+      "aliases": ["Wular", "Wullar Lake"], "sources": ["ramsar-sis"],
+      "admin_regions": { "located_in": ["IN-JK"] },
+      "facts": [ { "key": "ramsar_year", "label": "Designated Ramsar site", "numeric": 1990, "unit": "", "source": "ramsar-sis" } ],
+      "geometry": { "polygon": [[[74.50,34.28],[74.52,34.40],[74.65,34.42],[74.72,34.34],[74.64,34.25],[74.53,34.24],[74.50,34.28]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "sambhar-lake", "canonical_name": "Sambhar Salt Lake", "entity_type": "lake", "summary": "India's largest inland salt lake, in Rajasthan, and a major source of common salt.", "country_code": "IN", "state_code": "IN-RJ", "prominence": 56,
+      "aliases": ["Sambhar Lake", "Sambhar"], "sources": ["ramsar-sis"],
+      "admin_regions": { "located_in": ["IN-RJ"] },
+      "facts": [ { "key": "lake_type", "label": "Type", "text": "Inland saline lake", "source": "ramsar-sis" }, { "key": "ramsar_year", "label": "Designated Ramsar site", "numeric": 1990, "unit": "", "source": "ramsar-sis" } ],
+      "geometry": { "polygon": [[[74.88,26.88],[74.90,27.02],[75.15,27.05],[75.24,26.96],[75.12,26.88],[74.95,26.86],[74.88,26.88]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "pangong-tso", "canonical_name": "Pangong Tso", "entity_type": "lake", "summary": "A long, high-altitude endorheic lake in Ladakh extending east into Tibet, famous for its changing blue hues.", "country_code": "IN", "state_code": "IN-LA", "prominence": 70,
+      "aliases": ["Pangong Lake", "Pangong", "Banggong Co"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-LA"] },
+      "facts": [ { "key": "elevation_m", "label": "Elevation", "numeric": 4350, "unit": "m", "source": "survey-of-india" }, { "key": "lake_type", "label": "Type", "text": "Endorheic (landlocked) brackish lake", "source": "survey-of-india" } ],
+      "geometry": { "polygon": [[[78.58,33.70],[78.90,33.76],[79.30,33.80],[79.70,33.84],[79.72,33.78],[79.30,33.74],[78.92,33.70],[78.60,33.64],[78.58,33.70]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "dal-lake", "canonical_name": "Dal Lake", "entity_type": "lake", "summary": "An urban lake in Srinagar known for its houseboats and floating gardens, often called the 'Jewel in the crown of Kashmir'.", "country_code": "IN", "state_code": "IN-JK", "prominence": 68,
+      "aliases": ["Dal"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-JK"] },
+      "geometry": { "polygon": [[[74.84,34.08],[74.83,34.13],[74.88,34.16],[74.93,34.13],[74.91,34.08],[74.87,34.06],[74.84,34.08]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "kolleru-lake", "canonical_name": "Kolleru Lake", "entity_type": "lake", "summary": "One of India's largest freshwater lakes, lying between the Godavari and Krishna deltas in Andhra Pradesh.", "country_code": "IN", "state_code": "IN-AP", "prominence": 48,
+      "aliases": ["Kolleru"], "sources": ["ramsar-sis"],
+      "admin_regions": { "located_in": ["IN-AP"] },
+      "facts": [ { "key": "ramsar_year", "label": "Designated Ramsar site", "numeric": 2002, "unit": "", "source": "ramsar-sis" } ],
+      "geometry": { "polygon": [[[81.10,16.58],[81.12,16.73],[81.30,16.75],[81.36,16.66],[81.26,16.56],[81.14,16.55],[81.10,16.58]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "pulicat-lake", "canonical_name": "Pulicat Lake", "entity_type": "lake", "summary": "India's second-largest brackish-water lagoon, straddling the Andhra Pradesh and Tamil Nadu coast.", "country_code": "IN", "state_code": "IN-TN", "prominence": 46,
+      "aliases": ["Pulicat", "Pazhaverkadu Lake"], "sources": ["moefcc-protected-areas"],
+      "admin_regions": { "located_in": ["IN-AP", "IN-TN"] },
+      "geometry": { "polygon": [[[80.03,13.38],[80.03,13.60],[80.10,13.74],[80.18,13.70],[80.16,13.50],[80.12,13.36],[80.03,13.38]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "harike-wetland", "canonical_name": "Harike Wetland", "entity_type": "ramsar_site", "summary": "A man-made wetland at the confluence of the Beas and Sutlej rivers in Punjab, and a major stopover for migratory birds.", "country_code": "IN", "state_code": "IN-PB", "prominence": 44,
+      "aliases": ["Harike", "Harike Pattan", "Hari-ke-Pattan"], "sources": ["ramsar-sis"],
+      "admin_regions": { "located_in": ["IN-PB"] },
+      "facts": [ { "key": "ramsar_year", "label": "Designated Ramsar site", "numeric": 1990, "unit": "", "source": "ramsar-sis" } ],
+      "geometry": { "polygon": [[[74.92,31.12],[74.94,31.20],[75.10,31.22],[75.18,31.16],[75.08,31.10],[74.96,31.09],[74.92,31.12]]], "source": "schematic-dev-geometry" } },
+
+    { "slug": "bhakra-dam", "canonical_name": "Bhakra Dam", "entity_type": "dam", "summary": "A concrete gravity dam on the Sutlej in Himachal Pradesh, impounding the Gobind Sagar reservoir.", "country_code": "IN", "state_code": "IN-HP", "prominence": 64,
+      "aliases": ["Bhakra Nangal Dam", "Bhakra"], "sources": ["india-wris"],
+      "admin_regions": { "located_in": ["IN-HP"] },
+      "facts": [ { "key": "river", "label": "River", "text": "Sutlej", "source": "india-wris" }, { "key": "height_m", "label": "Height", "numeric": 226, "unit": "m", "source": "india-wris" }, { "key": "reservoir", "label": "Reservoir", "text": "Gobind Sagar", "source": "india-wris" } ],
+      "geometry": { "point": [76.4332, 31.4112], "approximate": false, "source": "india-wris" } },
+
+    { "slug": "sardar-sarovar-dam", "canonical_name": "Sardar Sarovar Dam", "entity_type": "dam", "summary": "A large gravity dam on the Narmada in Gujarat, the terminal structure of the Narmada Valley Project.", "country_code": "IN", "state_code": "IN-GJ", "prominence": 62,
+      "aliases": ["Sardar Sarovar", "Narmada Dam"], "sources": ["india-wris"],
+      "admin_regions": { "located_in": ["IN-GJ"] },
+      "facts": [ { "key": "river", "label": "River", "text": "Narmada", "source": "india-wris" } ],
+      "geometry": { "point": [73.7470, 21.8300], "approximate": false, "source": "india-wris" } },
+
+    { "slug": "hirakud-dam", "canonical_name": "Hirakud Dam", "entity_type": "dam", "summary": "One of the longest earthen dams in the world, built across the Mahanadi in Odisha.", "country_code": "IN", "state_code": "IN-OR", "prominence": 58,
+      "aliases": ["Hirakud"], "sources": ["india-wris"],
+      "admin_regions": { "located_in": ["IN-OR"] },
+      "facts": [ { "key": "river", "label": "River", "text": "Mahanadi", "source": "india-wris" }, { "key": "superlative", "label": "Superlative", "text": "Among the longest earthen dams in the world", "source": "india-wris" } ],
+      "geometry": { "point": [83.8720, 21.5230], "approximate": false, "source": "india-wris" } },
+
+    { "slug": "tehri-dam", "canonical_name": "Tehri Dam", "entity_type": "dam", "summary": "India's tallest dam, an embankment dam on the Bhagirathi river in Uttarakhand.", "country_code": "IN", "state_code": "IN-UT", "prominence": 58,
+      "aliases": ["Tehri"], "sources": ["india-wris"],
+      "admin_regions": { "located_in": ["IN-UT"] },
+      "facts": [ { "key": "river", "label": "River", "text": "Bhagirathi", "source": "india-wris" }, { "key": "height_m", "label": "Height", "numeric": 260, "unit": "m", "source": "india-wris" }, { "key": "superlative", "label": "Superlative", "text": "Tallest dam in India", "source": "india-wris" } ],
+      "geometry": { "point": [78.4800, 30.3780], "approximate": false, "source": "india-wris" } },
+
+    { "slug": "nagarjuna-sagar-dam", "canonical_name": "Nagarjuna Sagar Dam", "entity_type": "dam", "summary": "A masonry dam on the Krishna river between Telangana and Andhra Pradesh.", "country_code": "IN", "state_code": "IN-TG", "prominence": 54,
+      "aliases": ["Nagarjuna Sagar", "Nagarjunasagar"], "sources": ["india-wris"],
+      "admin_regions": { "located_in": ["IN-TG", "IN-AP"] },
+      "facts": [ { "key": "river", "label": "River", "text": "Krishna", "source": "india-wris" } ],
+      "geometry": { "point": [79.3120, 16.5750], "approximate": false, "source": "india-wris" } },
+
+    { "slug": "idukki-dam", "canonical_name": "Idukki Dam", "entity_type": "dam", "summary": "A double-curvature arch dam across the Periyar river in Kerala, one of the highest arch dams in Asia.", "country_code": "IN", "state_code": "IN-KL", "prominence": 50,
+      "aliases": ["Idukki"], "sources": ["india-wris"],
+      "admin_regions": { "located_in": ["IN-KL"] },
+      "facts": [ { "key": "river", "label": "River", "text": "Periyar", "source": "india-wris" }, { "key": "dam_type", "label": "Type", "text": "Double-curvature arch dam", "source": "india-wris" } ],
+      "geometry": { "point": [76.9770, 9.8450], "approximate": false, "source": "india-wris" } },
+
+    { "slug": "jog-falls", "canonical_name": "Jog Falls", "entity_type": "waterfall", "summary": "A segmented plunge waterfall on the Sharavathi river in Karnataka, among the highest in India.", "country_code": "IN", "state_code": "IN-KA", "prominence": 60,
+      "aliases": ["Gerosoppa Falls", "Jogada Gundi", "Jog"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-KA"] },
+      "facts": [ { "key": "height_m", "label": "Height", "numeric": 253, "unit": "m", "source": "survey-of-india" }, { "key": "river", "label": "River", "text": "Sharavathi", "source": "survey-of-india" } ],
+      "geometry": { "point": [74.8120, 14.2290], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "nohkalikai-falls", "canonical_name": "Nohkalikai Falls", "entity_type": "waterfall", "summary": "India's tallest plunge waterfall, near Cherrapunji on the Meghalaya plateau.", "country_code": "IN", "state_code": "IN-ML", "prominence": 56,
+      "aliases": ["Nohkalikai"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-ML"] },
+      "facts": [ { "key": "height_m", "label": "Height", "numeric": 340, "unit": "m", "source": "survey-of-india" }, { "key": "superlative", "label": "Superlative", "text": "Tallest plunge waterfall in India", "source": "survey-of-india" } ],
+      "geometry": { "point": [91.6860, 25.2760], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "dudhsagar-falls", "canonical_name": "Dudhsagar Falls", "entity_type": "waterfall", "summary": "A four-tiered waterfall on the Mandovi river at the Goa-Karnataka border in the Western Ghats.", "country_code": "IN", "state_code": "IN-GA", "prominence": 52,
+      "aliases": ["Dudhsagar", "Doodhsagar Falls"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-GA", "IN-KA"] },
+      "facts": [ { "key": "height_m", "label": "Height", "numeric": 310, "unit": "m", "source": "survey-of-india" } ],
+      "geometry": { "point": [74.3140, 15.3150], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "athirappilly-falls", "canonical_name": "Athirappilly Falls", "entity_type": "waterfall", "summary": "The largest waterfall in Kerala, on the Chalakudy river at the edge of the Sholayar forests.", "country_code": "IN", "state_code": "IN-KL", "prominence": 46,
+      "aliases": ["Athirappilly", "Athirapally Falls", "Niagara of India"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-KL"] },
+      "geometry": { "point": [76.5690, 10.2850], "approximate": false, "source": "survey-of-india" } },
+
+    { "slug": "chitrakote-falls", "canonical_name": "Chitrakote Falls", "entity_type": "waterfall", "summary": "A broad horseshoe waterfall on the Indravati river in Chhattisgarh, the widest in India.", "country_code": "IN", "state_code": "IN-CT", "prominence": 44,
+      "aliases": ["Chitrakoot Falls", "Chitrakote"], "sources": ["survey-of-india"],
+      "admin_regions": { "located_in": ["IN-CT"] },
+      "facts": [ { "key": "superlative", "label": "Superlative", "text": "Widest waterfall in India", "source": "survey-of-india" } ],
+      "geometry": { "point": [81.7000, 19.2000], "approximate": false, "source": "survey-of-india" } }
+  ]
+}

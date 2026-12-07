@@ -1,0 +1,66 @@
+# ---------------------------------------------------------------------------
+# Single ignore file for the whole monorepo.
+#
+# Deliberately NOT split per package: git applies the DEEPEST .gitignore last,
+# so a child file silently overrides a negation declared here. That exact
+# conflict previously caused frontend/.env.example to be excluded despite
+# being explicitly un-ignored. One file, one source of truth.
+# ---------------------------------------------------------------------------
+
+# ---- secrets: never commit -------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- node / next -----------------------------------------------------------
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.next/
+out/
+build/
+dist/
+.turbo/
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ---- python ----------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+uv.lock.bak
+
+# ---- test / coverage output (regenerated every run) ------------------------
+/coverage
+.coverage
+htmlcov/
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+
+# ---- editors / os ----------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# ---- local agent session files ---------------------------------------------
+.claude/
